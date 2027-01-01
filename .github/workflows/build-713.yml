@@ -1,0 +1,47 @@
+name: Build 7.1.3 (OPPO A57)
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [ msm89x7/7.1.3 ]
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Install dependencies
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq build-essential bc bison flex libssl-dev libelf-dev device-tree-compiler gcc-aarch64-linux-gnu zip
+
+      - name: Configure
+        run: |
+          make ARCH=arm64 CROSS_COMPILE=aarch64-linux-gnu- msm8916_defconfig
+          grep -E '^CONFIG_(DRM_PANEL_MSM8916_GENERATED|DRM_PANEL_OPPO_A57|TOUCHSCREEN_GOODIX|LEDS_LM3697|DRM_MSM)' .config || true
+
+      - name: Build dtbs
+        run: |
+          set -o pipefail
+          make -j"$(nproc)" ARCH=arm64 CROSS_COMPILE=aarch64-linux-gnu- dtbs 2>&1 | tee dtbs.log
+          ls -l arch/arm64/boot/dts/qcom/msm8937-oppo-a57.dtb
+
+      - name: Build kernel + modules
+        run: |
+          set -o pipefail
+          make -j"$(nproc)" ARCH=arm64 CROSS_COMPILE=aarch64-linux-gnu- Image.gz modules 2>&1 | tee build.log
+
+      - name: Upload artifacts
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: out-7.1.3
+          path: |
+            arch/arm64/boot/dts/qcom/msm8937-oppo-a57.dtb
+            arch/arm64/boot/Image.gz
+            .config
+            dtbs.log
+            build.log
