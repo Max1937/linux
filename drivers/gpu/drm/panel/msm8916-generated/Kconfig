@@ -194,3 +194,14 @@ config DRM_PANEL_WINGTECH_YASSY_ILI9881
 	default DRM_PANEL_MSM8916_GENERATED
 
 endmenu
+
+config DRM_PANEL_OPPO_A57_NT35521S
+	tristate "OPPO A57 (BOE NT35521S / HX8394F) panel"
+	default DRM_PANEL_MSM8916_GENERATED
+	depends on GPIOLIB && OF && REGULATOR && BACKLIGHT_CLASS_DEVICE
+	depends on DRM_MIPI_DSI
+	help
+	  Say Y or M here to enable the DRM panel driver for the OPPO A57
+	  (16061, MSM8940) BOE NT35521S and HX8394F 720x1280 video-mode
+	  panels. Panel variant is selected from the mdss_mdp.panel command
+	  line, matching the downstream 4.9/4.19 behaviour.
