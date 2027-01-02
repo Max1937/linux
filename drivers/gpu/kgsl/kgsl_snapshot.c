@@ -653,7 +653,7 @@ void kgsl_device_snapshot(struct kgsl_device *device,
 {
 	struct kgsl_snapshot_header *header = device->snapshot_memory.ptr;
 	struct kgsl_snapshot *snapshot;
-	struct timespec boot;
+	struct timespec64 boot;
 	phys_addr_t pa;
 
 	set_isdb_breakpoint_registers(device);
@@ -837,7 +837,7 @@ static int snapshot_release(struct kgsl_device *device,
 
 /* Dump the sysfs binary data to the user */
 static ssize_t snapshot_show(struct file *filep, struct kobject *kobj,
-	struct bin_attribute *attr, char *buf, loff_t off,
+	const struct bin_attribute *attr, char *buf, loff_t off,
 	size_t count)
 {
 	struct kgsl_device *device = kobj_to_device(kobj);

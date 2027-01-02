@@ -1578,7 +1578,6 @@ static int scm_lock_chunk(struct kgsl_memdesc *memdesc, int lock)
 	desc.arginfo = SCM_ARGS(6, SCM_RW, SCM_VAL, SCM_VAL, SCM_VAL, SCM_VAL,
 				SCM_VAL);
 	kmap_flush_unused();
-	kmap_atomic_flush_unused();
 	/*
 	 * scm_call2 now supports both 32 and 64 bit calls
 	 * so we dont need scm_call separately.
