@@ -1059,20 +1059,10 @@ static int a57_nt35521s_probe(struct mipi_dsi_device *dsi)
 	ctx->panel.prepare_prev_first = true;
 
 	/*
-	 * devm_drm_panel_add() instead of drm_panel_add(): it also registers a
-	 * devres action (drm_panel_remove) that unlinks the panel, so a probe
-	 * failure after this point cannot leave a dangling panel on the global
-	 * list. Because devres owns the remove, we must NOT call
-	 * drm_panel_remove() ourselves anywhere - that would drop the reference
-	 * twice. Every other in-tree devm_drm_panel_add() user does the same.
-	 *
-	 * We also deliberately do not call drm_panel_unprepare() from remove():
-	 * drm_panel.c warns about exactly that ("Your panel driver incorrectly
-	 * calls drm_panel_unprepare() in its shutdown routine").
+	 * 7.1.3 没有 devm_drm_panel_add()：drm_panel_add() 返回 void，
+	 * 面板从全局链表摘除要在 remove() 里显式 drm_panel_remove()。
 	 */
-	ret = devm_drm_panel_add(dev, &ctx->panel);
-	if (ret)
-		return dev_err_probe(dev, ret, "failed to add panel\n");
+	drm_panel_add(&ctx->panel);
 
 	return mipi_dsi_attach(dsi);
 }
@@ -1084,6 +1074,8 @@ static void a57_nt35521s_remove(struct mipi_dsi_device *dsi)
 	ret = mipi_dsi_detach(dsi);
 	if (ret < 0)
 		dev_err(&dsi->dev, "failed to detach from DSI host: %d\n", ret);
+
+	drm_panel_remove(&ctx->panel);
 
 	/* 面板本体由 devm_drm_panel_add() 注册的 devres 动作负责 unlink，
 	 * 这里不能再 drm_panel_remove()（会多 release 一次引用）。 */
