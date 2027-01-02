@@ -1208,7 +1208,7 @@ static const u8 a57_nt35521s_b8_on_104[] = {
 	0x29, 0x00,
 };
 
-static const struct oppo_panel_cmd a57_nt35521s_b8_on[] = {
+static const struct oppo_panel_cmd a57_nt35521s_b8_on_cmds[] = {
 	{ .data = a57_nt35521s_b8_on_0, .len = 5, .delay_ms = 0, .dcs0 = false },
 	{ .data = a57_nt35521s_b8_on_1, .len = 2, .delay_ms = 0, .dcs0 = false },
 	{ .data = a57_nt35521s_b8_on_2, .len = 2, .delay_ms = 0, .dcs0 = false },
@@ -1323,7 +1323,7 @@ static const u8 a57_nt35521s_b8_off_1[] = {
 	0x10, 0x00,
 };
 
-static const struct oppo_panel_cmd a57_nt35521s_b8_off[] = {
+static const struct oppo_panel_cmd a57_nt35521s_b8_off_cmds[] = {
 	{ .data = a57_nt35521s_b8_off_0, .len = 2, .delay_ms = 50, .dcs0 = true },
 	{ .data = a57_nt35521s_b8_off_1, .len = 2, .delay_ms = 100, .dcs0 = true },
 };
@@ -1431,7 +1431,7 @@ static const u8 a57_hx8394f_tianma_on_23[] = {
 	0x29, 0x00,
 };
 
-static const struct oppo_panel_cmd a57_hx8394f_tianma_on[] = {
+static const struct oppo_panel_cmd a57_hx8394f_tianma_on_cmds[] = {
 	{ .data = a57_hx8394f_tianma_on_0, .len = 4, .delay_ms = 0, .dcs0 = false },
 	{ .data = a57_hx8394f_tianma_on_1, .len = 11, .delay_ms = 0, .dcs0 = false },
 	{ .data = a57_hx8394f_tianma_on_2, .len = 7, .delay_ms = 0, .dcs0 = false },
@@ -1468,7 +1468,7 @@ static const u8 a57_hx8394f_tianma_off_2[] = {
 	0x10, 0x00,
 };
 
-static const struct oppo_panel_cmd a57_hx8394f_tianma_off[] = {
+static const struct oppo_panel_cmd a57_hx8394f_tianma_off_cmds[] = {
 	{ .data = a57_hx8394f_tianma_off_0, .len = 2, .delay_ms = 20, .dcs0 = true },
 	{ .data = a57_hx8394f_tianma_off_1, .len = 5, .delay_ms = 50, .dcs0 = false },
 	{ .data = a57_hx8394f_tianma_off_2, .len = 2, .delay_ms = 100, .dcs0 = true },
@@ -1577,7 +1577,7 @@ static const u8 a57_hx8394f_truly_on_23[] = {
 	0x29, 0x00,
 };
 
-static const struct oppo_panel_cmd a57_hx8394f_truly_on[] = {
+static const struct oppo_panel_cmd a57_hx8394f_truly_on_cmds[] = {
 	{ .data = a57_hx8394f_truly_on_0, .len = 4, .delay_ms = 0, .dcs0 = false },
 	{ .data = a57_hx8394f_truly_on_1, .len = 11, .delay_ms = 0, .dcs0 = false },
 	{ .data = a57_hx8394f_truly_on_2, .len = 7, .delay_ms = 0, .dcs0 = false },
@@ -1614,7 +1614,7 @@ static const u8 a57_hx8394f_truly_off_2[] = {
 	0x10, 0x00,
 };
 
-static const struct oppo_panel_cmd a57_hx8394f_truly_off[] = {
+static const struct oppo_panel_cmd a57_hx8394f_truly_off_cmds[] = {
 	{ .data = a57_hx8394f_truly_off_0, .len = 2, .delay_ms = 20, .dcs0 = true },
 	{ .data = a57_hx8394f_truly_off_1, .len = 5, .delay_ms = 50, .dcs0 = false },
 	{ .data = a57_hx8394f_truly_off_2, .len = 2, .delay_ms = 100, .dcs0 = true },
@@ -1725,7 +1725,7 @@ static const u8 a57_hx8394f_truly_new_on_24[] = {
 	0x29, 0x00,
 };
 
-static const struct oppo_panel_cmd a57_hx8394f_truly_new_on[] = {
+static const struct oppo_panel_cmd a57_hx8394f_truly_new_on_cmds[] = {
 	{ .data = a57_hx8394f_truly_new_on_0, .len = 4, .delay_ms = 0, .dcs0 = false },
 	{ .data = a57_hx8394f_truly_new_on_1, .len = 7, .delay_ms = 0, .dcs0 = false },
 	{ .data = a57_hx8394f_truly_new_on_2, .len = 11, .delay_ms = 0, .dcs0 = false },
@@ -1763,7 +1763,7 @@ static const u8 a57_hx8394f_truly_new_off_2[] = {
 	0x10, 0x00,
 };
 
-static const struct oppo_panel_cmd a57_hx8394f_truly_new_off[] = {
+static const struct oppo_panel_cmd a57_hx8394f_truly_new_off_cmds[] = {
 	{ .data = a57_hx8394f_truly_new_off_0, .len = 2, .delay_ms = 20, .dcs0 = true },
 	{ .data = a57_hx8394f_truly_new_off_1, .len = 5, .delay_ms = 50, .dcs0 = false },
 	{ .data = a57_hx8394f_truly_new_off_2, .len = 2, .delay_ms = 100, .dcs0 = true },
@@ -2162,7 +2162,7 @@ static const u8 a57_nt35521s_truly_on_124[] = {
 	0x29, 0x00,
 };
 
-static const struct oppo_panel_cmd a57_nt35521s_truly_on[] = {
+static const struct oppo_panel_cmd a57_nt35521s_truly_on_cmds[] = {
 	{ .data = a57_nt35521s_truly_on_0, .len = 6, .delay_ms = 0, .dcs0 = false },
 	{ .data = a57_nt35521s_truly_on_1, .len = 2, .delay_ms = 0, .dcs0 = false },
 	{ .data = a57_nt35521s_truly_on_2, .len = 14, .delay_ms = 0, .dcs0 = false },
@@ -2297,7 +2297,7 @@ static const u8 a57_nt35521s_truly_off_1[] = {
 	0x10, 0x00,
 };
 
-static const struct oppo_panel_cmd a57_nt35521s_truly_off[] = {
+static const struct oppo_panel_cmd a57_nt35521s_truly_off_cmds[] = {
 	{ .data = a57_nt35521s_truly_off_0, .len = 2, .delay_ms = 50, .dcs0 = true },
 	{ .data = a57_nt35521s_truly_off_1, .len = 2, .delay_ms = 100, .dcs0 = true },
 };
