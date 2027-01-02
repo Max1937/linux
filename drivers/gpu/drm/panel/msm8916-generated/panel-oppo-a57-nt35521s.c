@@ -2616,6 +2616,7 @@ static void a57_nt35521s_remove(struct mipi_dsi_device *dsi)
 
 static const struct of_device_id a57_nt35521s_of_match[] = {
 	{ .compatible = "oppo,a57-nt35521s-video" },
+	{ .compatible = "oppo,a57-hx8394f-video" },
 	{ }
 };
 MODULE_DEVICE_TABLE(of, a57_nt35521s_of_match);
