@@ -143,7 +143,7 @@ static int alloc_and_map(struct gmu_device *gmu, struct gmu_memdesc *md,
 	if (md->hostptr == NULL)
 		return -ENOMEM;
 
-	ret = iommu_map(domain, md->gmuaddr, md->physaddr, md->size, attrs);
+	ret = iommu_map(domain, md->gmuaddr, md->physaddr, md->size, attrs, GFP_KERNEL);
 
 	if (ret) {
 		dev_err(&gmu->pdev->dev,
@@ -288,7 +288,7 @@ static int gmu_iommu_cb_probe(struct gmu_device *gmu,
 	of_dma_configure(dev, node, true);
 
 	ctx->dev = dev;
-	ctx->domain = iommu_domain_alloc(&platform_bus_type);
+	ctx->domain = iommu_paging_domain_alloc(dev);
 	if (ctx->domain == NULL) {
 		dev_err(&gmu->pdev->dev, "gmu iommu fail to alloc %s domain\n",
 			ctx->name);
@@ -597,22 +597,23 @@ enum rpmh_vote_type {
 static int rpmh_arc_cmds(struct gmu_device *gmu,
 		struct rpmh_arc_vals *arc, const char *res_id)
 {
-	unsigned int len;
+	const void *db;
+	size_t len;
 
 	memset(arc, 0, sizeof(*arc));
 
-	len = cmd_db_read_aux_data_len(res_id);
-	if (len == 0)
+	db = cmd_db_read_aux_data(res_id, &len);
+	if (len == 0 || !db)
 		return -EINVAL;
 
 	if (len > (MAX_GX_LEVELS << 1)) {
 		dev_err(&gmu->pdev->dev,
 			"gfx cmddb size %d larger than alloc buf %d of %s\n",
-			len, (MAX_GX_LEVELS << 1), res_id);
+			(int)len, (MAX_GX_LEVELS << 1), res_id);
 		return -EINVAL;
 	}
 
-	cmd_db_read_aux_data(res_id, (uint8_t *)arc->val, len);
+	memcpy(arc->val, db, len);
 
 	/*
 	 * cmd_db_read_aux_data() gives us a zero-padded table of
