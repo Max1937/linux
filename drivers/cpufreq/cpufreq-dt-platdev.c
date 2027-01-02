@@ -154,6 +154,13 @@ static const struct of_device_id blocklist[] __initconst = {
 
 	{ .compatible = "qcom,apq8096", },
 	{ .compatible = "qcom,msm8909", },
+	/*
+	 * MSM8937/MSM8940 用 DT 里的 operating-points-v2 + APCS/a53pll 时钟表
+	 * 直接走 generic cpufreq-dt（与 4.19 的 qcom,msm-cpufreq 等效，
+	 * 但 4.19 的 msm_cpufreq 在 mainline 没有对应驱动）。
+	 */
+	{ .compatible = "qcom,msm8937", },
+	{ .compatible = "qcom,msm8940", },
 	{ .compatible = "qcom,msm8996", },
 	{ .compatible = "qcom,msm8998", },
 	{ .compatible = "qcom,qcm2290", },
