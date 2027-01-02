@@ -1714,7 +1714,7 @@ static void adreno_remove(struct platform_device *pdev)
 	}
 	clear_bit(ADRENO_DEVICE_INITIALIZED, &adreno_dev->priv);
 
-	return 0;
+	return;
 }
 
 static void adreno_fault_detect_init(struct adreno_device *adreno_dev)
