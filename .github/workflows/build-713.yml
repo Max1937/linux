@@ -30,6 +30,8 @@ jobs:
         run: |
           export CCACHE_DIR=$HOME/.cache/ccache
           make ARCH=arm64 CROSS_COMPILE=aarch64-linux-gnu- CC="ccache aarch64-linux-gnu-gcc" msm8916_defconfig
+          scripts/kconfig/merge_config.sh -m -O . .config arch/arm64/configs/oppo-a57.config
+          make ARCH=arm64 CROSS_COMPILE=aarch64-linux-gnu- olddefconfig
           grep -E '^CONFIG_(DRM_PANEL_MSM8916_GENERATED|DRM_PANEL_OPPO_A57|TOUCHSCREEN_GOODIX|LEDS_LM3697|DRM_MSM)' .config || true
 
       - name: Build dtbs
