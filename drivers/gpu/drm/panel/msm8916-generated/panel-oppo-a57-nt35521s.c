@@ -890,7 +890,1499 @@ static const struct drm_display_mode a57_hx8394f_mode = {
 };
 
 
+/* boe_nt35521s_b8: generated from 4.19 src_419dts/dsi-panel-oppo16061boe_nt35521s_b8_720p_video.dtsi */
+static const u8 a57_nt35521s_b8_on_0[] = {
+	0xff, 0xaa, 0x55, 0x25, 0x01,
+};
+static const u8 a57_nt35521s_b8_on_1[] = {
+	0xfc, 0x08,
+};
+static const u8 a57_nt35521s_b8_on_2[] = {
+	0xfc, 0x00,
+};
+static const u8 a57_nt35521s_b8_on_3[] = {
+	0xff, 0xaa, 0x55, 0x25, 0x00,
+};
+static const u8 a57_nt35521s_b8_on_4[] = {
+	0xf0, 0x55, 0xaa, 0x52, 0x08, 0x00,
+};
+static const u8 a57_nt35521s_b8_on_5[] = {
+	0xd9, 0x01, 0x01, 0x4d,
+};
+static const u8 a57_nt35521s_b8_on_6[] = {
+	0xec, 0x05,
+};
+static const u8 a57_nt35521s_b8_on_7[] = {
+	0xb1, 0x68, 0x21,
+};
+static const u8 a57_nt35521s_b8_on_8[] = {
+	0xb6, 0x0e,
+};
+static const u8 a57_nt35521s_b8_on_9[] = {
+	0xb8, 0x00, 0x00, 0x00, 0x00,
+};
+static const u8 a57_nt35521s_b8_on_10[] = {
+	0xbb, 0x11, 0x11,
+};
+static const u8 a57_nt35521s_b8_on_11[] = {
+	0xbc, 0x00, 0x00,
+};
+static const u8 a57_nt35521s_b8_on_12[] = {
+	0xc8, 0x83,
+};
+static const u8 a57_nt35521s_b8_on_13[] = {
+	0xf0, 0x55, 0xaa, 0x52, 0x08, 0x01,
+};
+static const u8 a57_nt35521s_b8_on_14[] = {
+	0xb3, 0x19, 0x19,
+};
+static const u8 a57_nt35521s_b8_on_15[] = {
+	0xb4, 0x19, 0x19,
+};
+static const u8 a57_nt35521s_b8_on_16[] = {
+	0xb5, 0x03, 0x03,
+};
+static const u8 a57_nt35521s_b8_on_17[] = {
+	0xb8, 0x05, 0x05,
+};
+static const u8 a57_nt35521s_b8_on_18[] = {
+	0xb9, 0x15, 0x15,
+};
+static const u8 a57_nt35521s_b8_on_19[] = {
+	0xba, 0x05, 0x05,
+};
+static const u8 a57_nt35521s_b8_on_20[] = {
+	0xbc, 0x58, 0x00,
+};
+static const u8 a57_nt35521s_b8_on_21[] = {
+	0xbd, 0x58, 0x00,
+};
+static const u8 a57_nt35521s_b8_on_22[] = {
+	0xc0, 0x0c,
+};
+static const u8 a57_nt35521s_b8_on_23[] = {
+	0xca, 0x00,
+};
+static const u8 a57_nt35521s_b8_on_24[] = {
+	0xf0, 0x55, 0xaa, 0x52, 0x08, 0x02,
+};
+static const u8 a57_nt35521s_b8_on_25[] = {
+	0xf0, 0x55, 0xaa, 0x52, 0x08, 0x06,
+};
+static const u8 a57_nt35521s_b8_on_26[] = {
+	0xb0, 0x2e, 0x2e,
+};
+static const u8 a57_nt35521s_b8_on_27[] = {
+	0xb1, 0x02, 0x00,
+};
+static const u8 a57_nt35521s_b8_on_28[] = {
+	0xb2, 0x16, 0x18,
+};
+static const u8 a57_nt35521s_b8_on_29[] = {
+	0xb3, 0x10, 0x12,
+};
+static const u8 a57_nt35521s_b8_on_30[] = {
+	0xb4, 0x34, 0x34,
+};
+static const u8 a57_nt35521s_b8_on_31[] = {
+	0xb5, 0x34, 0x34,
+};
+static const u8 a57_nt35521s_b8_on_32[] = {
+	0xb6, 0x34, 0x34,
+};
+static const u8 a57_nt35521s_b8_on_33[] = {
+	0xb7, 0x34, 0x2e,
+};
+static const u8 a57_nt35521s_b8_on_34[] = {
+	0xb8, 0x2e, 0x2e,
+};
+static const u8 a57_nt35521s_b8_on_35[] = {
+	0xb9, 0x2d, 0x2d,
+};
+static const u8 a57_nt35521s_b8_on_36[] = {
+	0xba, 0x2d, 0x2d,
+};
+static const u8 a57_nt35521s_b8_on_37[] = {
+	0xbb, 0x2e, 0x2e,
+};
+static const u8 a57_nt35521s_b8_on_38[] = {
+	0xbc, 0x2e, 0x34,
+};
+static const u8 a57_nt35521s_b8_on_39[] = {
+	0xbd, 0x34, 0x34,
+};
+static const u8 a57_nt35521s_b8_on_40[] = {
+	0xbe, 0x34, 0x34,
+};
+static const u8 a57_nt35521s_b8_on_41[] = {
+	0xbf, 0x34, 0x34,
+};
+static const u8 a57_nt35521s_b8_on_42[] = {
+	0xc0, 0x13, 0x11,
+};
+static const u8 a57_nt35521s_b8_on_43[] = {
+	0xc1, 0x19, 0x17,
+};
+static const u8 a57_nt35521s_b8_on_44[] = {
+	0xc2, 0x01, 0x03,
+};
+static const u8 a57_nt35521s_b8_on_45[] = {
+	0xc3, 0x2e, 0x2e,
+};
+static const u8 a57_nt35521s_b8_on_46[] = {
+	0xe5, 0x34, 0x34,
+};
+static const u8 a57_nt35521s_b8_on_47[] = {
+	0xc4, 0x2e, 0x2d,
+};
+static const u8 a57_nt35521s_b8_on_48[] = {
+	0xc5, 0x01, 0x03,
+};
+static const u8 a57_nt35521s_b8_on_49[] = {
+	0xc6, 0x13, 0x11,
+};
+static const u8 a57_nt35521s_b8_on_50[] = {
+	0xc7, 0x19, 0x17,
+};
+static const u8 a57_nt35521s_b8_on_51[] = {
+	0xc8, 0x34, 0x34,
+};
+static const u8 a57_nt35521s_b8_on_52[] = {
+	0xc9, 0x34, 0x34,
+};
+static const u8 a57_nt35521s_b8_on_53[] = {
+	0xca, 0x34, 0x34,
+};
+static const u8 a57_nt35521s_b8_on_54[] = {
+	0xcb, 0x34, 0x2e,
+};
+static const u8 a57_nt35521s_b8_on_55[] = {
+	0xcc, 0x2e, 0x2e,
+};
+static const u8 a57_nt35521s_b8_on_56[] = {
+	0xcd, 0x2d, 0x2e,
+};
+static const u8 a57_nt35521s_b8_on_57[] = {
+	0xce, 0x2e, 0x2d,
+};
+static const u8 a57_nt35521s_b8_on_58[] = {
+	0xcf, 0x2e, 0x2e,
+};
+static const u8 a57_nt35521s_b8_on_59[] = {
+	0xd0, 0x2e, 0x34,
+};
+static const u8 a57_nt35521s_b8_on_60[] = {
+	0xd1, 0x34, 0x34,
+};
+static const u8 a57_nt35521s_b8_on_61[] = {
+	0xd2, 0x34, 0x34,
+};
+static const u8 a57_nt35521s_b8_on_62[] = {
+	0xd3, 0x34, 0x34,
+};
+static const u8 a57_nt35521s_b8_on_63[] = {
+	0xd4, 0x16, 0x18,
+};
+static const u8 a57_nt35521s_b8_on_64[] = {
+	0xd5, 0x10, 0x12,
+};
+static const u8 a57_nt35521s_b8_on_65[] = {
+	0xd6, 0x02, 0x00,
+};
+static const u8 a57_nt35521s_b8_on_66[] = {
+	0xd7, 0x2d, 0x2e,
+};
+static const u8 a57_nt35521s_b8_on_67[] = {
+	0xd8, 0x00, 0x00, 0x00, 0x00, 0x00,
+};
+static const u8 a57_nt35521s_b8_on_68[] = {
+	0xd9, 0x00, 0x00, 0x00, 0x00, 0x00,
+};
+static const u8 a57_nt35521s_b8_on_69[] = {
+	0xe6, 0x34, 0x34,
+};
+static const u8 a57_nt35521s_b8_on_70[] = {
+	0xf0, 0x55, 0xaa, 0x52, 0x08, 0x05,
+};
+static const u8 a57_nt35521s_b8_on_71[] = {
+	0xc0, 0x09,
+};
+static const u8 a57_nt35521s_b8_on_72[] = {
+	0xc1, 0x07,
+};
+static const u8 a57_nt35521s_b8_on_73[] = {
+	0xc8, 0x07, 0x20,
+};
+static const u8 a57_nt35521s_b8_on_74[] = {
+	0xc9, 0x03, 0x20,
+};
+static const u8 a57_nt35521s_b8_on_75[] = {
+	0xd1, 0x00, 0x04, 0xfd, 0x07, 0x00,
+};
+static const u8 a57_nt35521s_b8_on_76[] = {
+	0xd2, 0x00, 0x05, 0x05, 0x03, 0x00,
+};
+static const u8 a57_nt35521s_b8_on_77[] = {
+	0xf0, 0x55, 0xaa, 0x52, 0x08, 0x03,
+};
+static const u8 a57_nt35521s_b8_on_78[] = {
+	0xb0, 0x00, 0x00,
+};
+static const u8 a57_nt35521s_b8_on_79[] = {
+	0xb1, 0x00, 0x00,
+};
+static const u8 a57_nt35521s_b8_on_80[] = {
+	0xb2, 0x05, 0x01, 0x00, 0x00, 0x00,
+};
+static const u8 a57_nt35521s_b8_on_81[] = {
+	0xb3, 0x05, 0x01, 0x00, 0x00, 0x00,
+};
+static const u8 a57_nt35521s_b8_on_82[] = {
+	0xba, 0x53, 0x01, 0x00, 0x00, 0x00,
+};
+static const u8 a57_nt35521s_b8_on_83[] = {
+	0xbb, 0x53, 0x01, 0x00, 0x00, 0x00,
+};
+static const u8 a57_nt35521s_b8_on_84[] = {
+	0xf0, 0x55, 0xaa, 0x52, 0x08, 0x04,
+};
+static const u8 a57_nt35521s_b8_on_85[] = {
+	0xc3, 0x83,
+};
+static const u8 a57_nt35521s_b8_on_86[] = {
+	0xe5, 0x18,
+};
+static const u8 a57_nt35521s_b8_on_87[] = {
+	0xea, 0x00, 0x01, 0x00, 0x4c,
+};
+static const u8 a57_nt35521s_b8_on_88[] = {
+	0x53, 0x24,
+};
+static const u8 a57_nt35521s_b8_on_89[] = {
+	0x55, 0x01,
+};
+static const u8 a57_nt35521s_b8_on_90[] = {
+	0xf0, 0x55, 0xaa, 0x52, 0x08, 0x00,
+};
+static const u8 a57_nt35521s_b8_on_91[] = {
+	0xd6, 0x22,
+};
+static const u8 a57_nt35521s_b8_on_92[] = {
+	0xd5, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00,
+	0x00, 0x00,
+};
+static const u8 a57_nt35521s_b8_on_93[] = {
+	0xd9, 0x01, 0x01, 0x4d,
+};
+static const u8 a57_nt35521s_b8_on_94[] = {
+	0x51, 0xff,
+};
+static const u8 a57_nt35521s_b8_on_95[] = {
+	0x55, 0x01,
+};
+static const u8 a57_nt35521s_b8_on_96[] = {
+	0x53, 0x2c,
+};
+static const u8 a57_nt35521s_b8_on_97[] = {
+	0x35, 0x00,
+};
+static const u8 a57_nt35521s_b8_on_98[] = {
+	0x11, 0x00,
+};
+static const u8 a57_nt35521s_b8_on_99[] = {
+	0xf0, 0x55, 0xaa, 0x52, 0x08, 0x01,
+};
+static const u8 a57_nt35521s_b8_on_100[] = {
+	0xb9, 0x35, 0x35,
+};
+static const u8 a57_nt35521s_b8_on_101[] = {
+	0xba, 0x25, 0x25,
+};
+static const u8 a57_nt35521s_b8_on_102[] = {
+	0xf0, 0x55, 0xaa, 0x52, 0x08, 0x04,
+};
+static const u8 a57_nt35521s_b8_on_103[] = {
+	0xea, 0x00, 0x00, 0x00, 0x4c,
+};
+static const u8 a57_nt35521s_b8_on_104[] = {
+	0x29, 0x00,
+};
+
+static const struct oppo_panel_cmd a57_nt35521s_b8_on[] = {
+	{ .data = a57_nt35521s_b8_on_0, .len = 5, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_b8_on_1, .len = 2, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_b8_on_2, .len = 2, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_b8_on_3, .len = 5, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_b8_on_4, .len = 6, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_b8_on_5, .len = 4, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_b8_on_6, .len = 2, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_b8_on_7, .len = 3, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_b8_on_8, .len = 2, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_b8_on_9, .len = 5, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_b8_on_10, .len = 3, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_b8_on_11, .len = 3, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_b8_on_12, .len = 2, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_b8_on_13, .len = 6, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_b8_on_14, .len = 3, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_b8_on_15, .len = 3, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_b8_on_16, .len = 3, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_b8_on_17, .len = 3, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_b8_on_18, .len = 3, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_b8_on_19, .len = 3, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_b8_on_20, .len = 3, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_b8_on_21, .len = 3, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_b8_on_22, .len = 2, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_b8_on_23, .len = 2, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_b8_on_24, .len = 6, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_b8_on_25, .len = 6, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_b8_on_26, .len = 3, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_b8_on_27, .len = 3, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_b8_on_28, .len = 3, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_b8_on_29, .len = 3, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_b8_on_30, .len = 3, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_b8_on_31, .len = 3, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_b8_on_32, .len = 3, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_b8_on_33, .len = 3, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_b8_on_34, .len = 3, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_b8_on_35, .len = 3, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_b8_on_36, .len = 3, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_b8_on_37, .len = 3, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_b8_on_38, .len = 3, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_b8_on_39, .len = 3, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_b8_on_40, .len = 3, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_b8_on_41, .len = 3, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_b8_on_42, .len = 3, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_b8_on_43, .len = 3, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_b8_on_44, .len = 3, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_b8_on_45, .len = 3, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_b8_on_46, .len = 3, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_b8_on_47, .len = 3, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_b8_on_48, .len = 3, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_b8_on_49, .len = 3, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_b8_on_50, .len = 3, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_b8_on_51, .len = 3, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_b8_on_52, .len = 3, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_b8_on_53, .len = 3, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_b8_on_54, .len = 3, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_b8_on_55, .len = 3, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_b8_on_56, .len = 3, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_b8_on_57, .len = 3, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_b8_on_58, .len = 3, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_b8_on_59, .len = 3, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_b8_on_60, .len = 3, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_b8_on_61, .len = 3, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_b8_on_62, .len = 3, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_b8_on_63, .len = 3, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_b8_on_64, .len = 3, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_b8_on_65, .len = 3, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_b8_on_66, .len = 3, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_b8_on_67, .len = 6, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_b8_on_68, .len = 6, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_b8_on_69, .len = 3, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_b8_on_70, .len = 6, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_b8_on_71, .len = 2, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_b8_on_72, .len = 2, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_b8_on_73, .len = 3, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_b8_on_74, .len = 3, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_b8_on_75, .len = 6, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_b8_on_76, .len = 6, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_b8_on_77, .len = 6, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_b8_on_78, .len = 3, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_b8_on_79, .len = 3, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_b8_on_80, .len = 6, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_b8_on_81, .len = 6, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_b8_on_82, .len = 6, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_b8_on_83, .len = 6, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_b8_on_84, .len = 6, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_b8_on_85, .len = 2, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_b8_on_86, .len = 2, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_b8_on_87, .len = 5, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_b8_on_88, .len = 2, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_b8_on_89, .len = 2, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_b8_on_90, .len = 6, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_b8_on_91, .len = 2, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_b8_on_92, .len = 14, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_b8_on_93, .len = 4, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_b8_on_94, .len = 2, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_b8_on_95, .len = 2, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_b8_on_96, .len = 2, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_b8_on_97, .len = 2, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_b8_on_98, .len = 2, .delay_ms = 120, .dcs0 = true },
+	{ .data = a57_nt35521s_b8_on_99, .len = 6, .delay_ms = 10, .dcs0 = false },
+	{ .data = a57_nt35521s_b8_on_100, .len = 3, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_b8_on_101, .len = 3, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_b8_on_102, .len = 6, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_b8_on_103, .len = 5, .delay_ms = 10, .dcs0 = false },
+	{ .data = a57_nt35521s_b8_on_104, .len = 2, .delay_ms = 10, .dcs0 = true },
+};
+
+static const u8 a57_nt35521s_b8_off_0[] = {
+	0x28, 0x00,
+};
+static const u8 a57_nt35521s_b8_off_1[] = {
+	0x10, 0x00,
+};
+
+static const struct oppo_panel_cmd a57_nt35521s_b8_off[] = {
+	{ .data = a57_nt35521s_b8_off_0, .len = 2, .delay_ms = 50, .dcs0 = true },
+	{ .data = a57_nt35521s_b8_off_1, .len = 2, .delay_ms = 100, .dcs0 = true },
+};
+
+static const struct drm_display_mode a57_nt35521s_b8_mode = {
+	.clock = 85674,
+	.hdisplay = 720,
+	.hsync_start = 720 + 174,
+	.hsync_end = 720 + 174 + 12,
+	.htotal = 720 + 174 + 12 + 184,
+	.vdisplay = 1280,
+	.vsync_start = 1280 + 14,
+	.vsync_end = 1280 + 14 + 1,
+	.vtotal = 1280 + 14 + 1 + 15,
+	.width_mm = 65,
+	.height_mm = 115,
+	.type = DRM_MODE_TYPE_DRIVER | DRM_MODE_TYPE_PREFERRED,
+};
+
+/* tianma_hx8394f: generated from 4.19 src_419dts/dsi-panel-oppo16061tianma_hx8394f_720p_video.dtsi */
+static const u8 a57_hx8394f_tianma_on_0[] = {
+	0xb9, 0xff, 0x83, 0x94,
+};
+static const u8 a57_hx8394f_tianma_on_1[] = {
+	0xb1, 0x48, 0x0f, 0x6f, 0x09, 0x33, 0x54, 0x71, 0x31, 0x4d, 0x2f,
+};
+static const u8 a57_hx8394f_tianma_on_2[] = {
+	0xba, 0x63, 0x03, 0x68, 0x6b, 0xb2, 0xc0,
+};
+static const u8 a57_hx8394f_tianma_on_3[] = {
+	0xb2, 0x00, 0x80, 0x64, 0x0e, 0x0d, 0x2f,
+};
+static const u8 a57_hx8394f_tianma_on_4[] = {
+	0xb4, 0x00, 0x70, 0x02, 0x74, 0x00, 0x70, 0x01, 0x0c, 0x84, 0x35, 0x00,
+	0x1f, 0x00, 0x70, 0x00, 0x70, 0x00, 0x70, 0x01, 0x0c, 0x84,
+};
+static const u8 a57_hx8394f_tianma_on_5[] = {
+	0xb6, 0x64, 0x64,
+};
+static const u8 a57_hx8394f_tianma_on_6[] = {
+	0xd3, 0x30, 0x00, 0x07, 0x07, 0x00, 0x00, 0x10, 0x00, 0x32, 0x10, 0x05,
+	0x00, 0x05, 0x32, 0x10, 0x00, 0x00, 0x00, 0x32, 0x10, 0x00, 0x00, 0x00,
+	0x36, 0x03, 0x09, 0x09, 0x37, 0x00, 0x00, 0x37, 0x0e, 0x40,
+};
+static const u8 a57_hx8394f_tianma_on_7[] = {
+	0xd5, 0x24, 0x25, 0x18, 0x18, 0x18, 0x18, 0x18, 0x18, 0x19, 0x19, 0x20,
+	0x21, 0x22, 0x23, 0x02, 0x03, 0x00, 0x01, 0x18, 0x18, 0x06, 0x07, 0x04,
+	0x05, 0x18, 0x18, 0x18, 0x18, 0x18, 0x18, 0x18, 0x18, 0x18, 0x18, 0x18,
+	0x18, 0x18, 0x18, 0x18, 0x18, 0x18, 0x18, 0x18, 0x18,
+};
+static const u8 a57_hx8394f_tianma_on_8[] = {
+	0xd6, 0x25, 0x24, 0x18, 0x18, 0x18, 0x18, 0x19, 0x19, 0x18, 0x18, 0x23,
+	0x22, 0x21, 0x20, 0x05, 0x04, 0x07, 0x06, 0x18, 0x18, 0x01, 0x00, 0x03,
+	0x02, 0x18, 0x18, 0x18, 0x18, 0x18, 0x18, 0x18, 0x18, 0x18, 0x18, 0x18,
+	0x18, 0x18, 0x18, 0x18, 0x18, 0x18, 0x18, 0x18, 0x18,
+};
+static const u8 a57_hx8394f_tianma_on_9[] = {
+	0xe0, 0x00, 0x06, 0x15, 0x1c, 0x21, 0x25, 0x29, 0x28, 0x55, 0x66, 0x78,
+	0x78, 0x83, 0x95, 0x9b, 0x9f, 0xab, 0xac, 0xa4, 0xb0, 0xbd, 0x5c, 0x59,
+	0x5b, 0x5e, 0x60, 0x64, 0x69, 0x7f, 0x00, 0x06, 0x15, 0x1c, 0x21, 0x25,
+	0x29, 0x28, 0x55, 0x66, 0x78, 0x78, 0x83, 0x95, 0x9b, 0x9f, 0xab, 0xac,
+	0xa4, 0xb0, 0xbd, 0x5c, 0x59, 0x5b, 0x5e, 0x60, 0x64, 0x69, 0x7f,
+};
+static const u8 a57_hx8394f_tianma_on_10[] = {
+	0xd2, 0x22,
+};
+static const u8 a57_hx8394f_tianma_on_11[] = {
+	0xc0, 0x1f, 0x31,
+};
+static const u8 a57_hx8394f_tianma_on_12[] = {
+	0xcc, 0x07,
+};
+static const u8 a57_hx8394f_tianma_on_13[] = {
+	0xd4, 0x02,
+};
+static const u8 a57_hx8394f_tianma_on_14[] = {
+	0xbd, 0x00,
+};
+static const u8 a57_hx8394f_tianma_on_15[] = {
+	0xc6, 0xef,
+};
+static const u8 a57_hx8394f_tianma_on_16[] = {
+	0x51, 0xff,
+};
+static const u8 a57_hx8394f_tianma_on_17[] = {
+	0x53, 0x24,
+};
+static const u8 a57_hx8394f_tianma_on_18[] = {
+	0x55, 0x01,
+};
+static const u8 a57_hx8394f_tianma_on_19[] = {
+	0x35, 0x00,
+};
+static const u8 a57_hx8394f_tianma_on_20[] = {
+	0x11, 0x00,
+};
+static const u8 a57_hx8394f_tianma_on_21[] = {
+	0xc9, 0x13, 0x00, 0x0a, 0x05, 0xb1, 0x05, 0x00,
+};
+static const u8 a57_hx8394f_tianma_on_22[] = {
+	0xb2, 0x00, 0x80, 0x64, 0x0e, 0x0d, 0x2f, 0x00, 0x00, 0x00, 0x00, 0xc0,
+	0x18,
+};
+static const u8 a57_hx8394f_tianma_on_23[] = {
+	0x29, 0x00,
+};
+
+static const struct oppo_panel_cmd a57_hx8394f_tianma_on[] = {
+	{ .data = a57_hx8394f_tianma_on_0, .len = 4, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_hx8394f_tianma_on_1, .len = 11, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_hx8394f_tianma_on_2, .len = 7, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_hx8394f_tianma_on_3, .len = 7, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_hx8394f_tianma_on_4, .len = 22, .delay_ms = 5, .dcs0 = false },
+	{ .data = a57_hx8394f_tianma_on_5, .len = 3, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_hx8394f_tianma_on_6, .len = 34, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_hx8394f_tianma_on_7, .len = 45, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_hx8394f_tianma_on_8, .len = 45, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_hx8394f_tianma_on_9, .len = 59, .delay_ms = 20, .dcs0 = false },
+	{ .data = a57_hx8394f_tianma_on_10, .len = 2, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_hx8394f_tianma_on_11, .len = 3, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_hx8394f_tianma_on_12, .len = 2, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_hx8394f_tianma_on_13, .len = 2, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_hx8394f_tianma_on_14, .len = 2, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_hx8394f_tianma_on_15, .len = 2, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_hx8394f_tianma_on_16, .len = 2, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_hx8394f_tianma_on_17, .len = 2, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_hx8394f_tianma_on_18, .len = 2, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_hx8394f_tianma_on_19, .len = 2, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_hx8394f_tianma_on_20, .len = 2, .delay_ms = 120, .dcs0 = true },
+	{ .data = a57_hx8394f_tianma_on_21, .len = 8, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_hx8394f_tianma_on_22, .len = 13, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_hx8394f_tianma_on_23, .len = 2, .delay_ms = 10, .dcs0 = true },
+};
+
+static const u8 a57_hx8394f_tianma_off_0[] = {
+	0x28, 0x00,
+};
+static const u8 a57_hx8394f_tianma_off_1[] = {
+	0xb0, 0x00, 0x11, 0x7c, 0x0b,
+};
+static const u8 a57_hx8394f_tianma_off_2[] = {
+	0x10, 0x00,
+};
+
+static const struct oppo_panel_cmd a57_hx8394f_tianma_off[] = {
+	{ .data = a57_hx8394f_tianma_off_0, .len = 2, .delay_ms = 20, .dcs0 = true },
+	{ .data = a57_hx8394f_tianma_off_1, .len = 5, .delay_ms = 50, .dcs0 = false },
+	{ .data = a57_hx8394f_tianma_off_2, .len = 2, .delay_ms = 100, .dcs0 = true },
+};
+
+static const struct drm_display_mode a57_hx8394f_tianma_mode = {
+	.clock = 80076,
+	.hdisplay = 720,
+	.hsync_start = 720 + 148,
+	.hsync_end = 720 + 148 + 10,
+	.htotal = 720 + 148 + 10 + 140,
+	.vdisplay = 1280,
+	.vsync_start = 1280 + 15,
+	.vsync_end = 1280 + 15 + 4,
+	.vtotal = 1280 + 15 + 4 + 12,
+	.width_mm = 65,
+	.height_mm = 115,
+	.type = DRM_MODE_TYPE_DRIVER | DRM_MODE_TYPE_PREFERRED,
+};
+
+/* truly_hx8394f: generated from 4.19 src_419dts/dsi-panel-oppo16061truly_hx8394f_720p_video.dtsi */
+static const u8 a57_hx8394f_truly_on_0[] = {
+	0xb9, 0xff, 0x83, 0x94,
+};
+static const u8 a57_hx8394f_truly_on_1[] = {
+	0xb1, 0x48, 0x0f, 0x6f, 0x09, 0x33, 0x54, 0x71, 0x31, 0x4d, 0x2f,
+};
+static const u8 a57_hx8394f_truly_on_2[] = {
+	0xba, 0x63, 0x03, 0x68, 0x6b, 0xb2, 0xc0,
+};
+static const u8 a57_hx8394f_truly_on_3[] = {
+	0xb2, 0x00, 0x80, 0x64, 0x0e, 0x0d, 0x2f,
+};
+static const u8 a57_hx8394f_truly_on_4[] = {
+	0xb4, 0x00, 0x70, 0x02, 0x74, 0x00, 0x70, 0x01, 0x0c, 0x84, 0x35, 0x00,
+	0x1f, 0x00, 0x70, 0x00, 0x70, 0x00, 0x70, 0x01, 0x0c, 0x84,
+};
+static const u8 a57_hx8394f_truly_on_5[] = {
+	0xb6, 0x64, 0x64,
+};
+static const u8 a57_hx8394f_truly_on_6[] = {
+	0xd3, 0x30, 0x00, 0x07, 0x07, 0x00, 0x00, 0x10, 0x00, 0x32, 0x10, 0x05,
+	0x00, 0x05, 0x32, 0x10, 0x00, 0x00, 0x00, 0x32, 0x10, 0x00, 0x00, 0x00,
+	0x36, 0x03, 0x09, 0x09, 0x37, 0x00, 0x00, 0x37, 0x0e, 0x40,
+};
+static const u8 a57_hx8394f_truly_on_7[] = {
+	0xd5, 0x24, 0x25, 0x18, 0x18, 0x18, 0x18, 0x18, 0x18, 0x19, 0x19, 0x20,
+	0x21, 0x22, 0x23, 0x02, 0x03, 0x00, 0x01, 0x18, 0x18, 0x06, 0x07, 0x04,
+	0x05, 0x18, 0x18, 0x18, 0x18, 0x18, 0x18, 0x18, 0x18, 0x18, 0x18, 0x18,
+	0x18, 0x18, 0x18, 0x18, 0x18, 0x18, 0x18, 0x18, 0x18,
+};
+static const u8 a57_hx8394f_truly_on_8[] = {
+	0xd6, 0x25, 0x24, 0x18, 0x18, 0x18, 0x18, 0x19, 0x19, 0x18, 0x18, 0x23,
+	0x22, 0x21, 0x20, 0x05, 0x04, 0x07, 0x06, 0x18, 0x18, 0x01, 0x00, 0x03,
+	0x02, 0x18, 0x18, 0x18, 0x18, 0x18, 0x18, 0x18, 0x18, 0x18, 0x18, 0x18,
+	0x18, 0x18, 0x18, 0x18, 0x18, 0x18, 0x18, 0x18, 0x18,
+};
+static const u8 a57_hx8394f_truly_on_9[] = {
+	0xe0, 0x00, 0x06, 0x15, 0x1c, 0x21, 0x25, 0x29, 0x28, 0x55, 0x66, 0x78,
+	0x78, 0x83, 0x95, 0x9b, 0x9f, 0xab, 0xac, 0xa4, 0xb0, 0xbd, 0x5c, 0x59,
+	0x5b, 0x5e, 0x60, 0x64, 0x69, 0x7f, 0x00, 0x06, 0x15, 0x1c, 0x21, 0x25,
+	0x29, 0x28, 0x55, 0x66, 0x78, 0x78, 0x83, 0x95, 0x9b, 0x9f, 0xab, 0xac,
+	0xa4, 0xb0, 0xbd, 0x5c, 0x59, 0x5b, 0x5e, 0x60, 0x64, 0x69, 0x7f,
+};
+static const u8 a57_hx8394f_truly_on_10[] = {
+	0xd2, 0x22,
+};
+static const u8 a57_hx8394f_truly_on_11[] = {
+	0xc0, 0x1f, 0x31,
+};
+static const u8 a57_hx8394f_truly_on_12[] = {
+	0xcc, 0x07,
+};
+static const u8 a57_hx8394f_truly_on_13[] = {
+	0xd4, 0x02,
+};
+static const u8 a57_hx8394f_truly_on_14[] = {
+	0xbd, 0x00,
+};
+static const u8 a57_hx8394f_truly_on_15[] = {
+	0xc6, 0xef,
+};
+static const u8 a57_hx8394f_truly_on_16[] = {
+	0x51, 0xff,
+};
+static const u8 a57_hx8394f_truly_on_17[] = {
+	0x53, 0x24,
+};
+static const u8 a57_hx8394f_truly_on_18[] = {
+	0x55, 0x01,
+};
+static const u8 a57_hx8394f_truly_on_19[] = {
+	0x35, 0x00,
+};
+static const u8 a57_hx8394f_truly_on_20[] = {
+	0x11, 0x00,
+};
+static const u8 a57_hx8394f_truly_on_21[] = {
+	0xc9, 0x13, 0x00, 0x0a, 0x1e, 0xb1, 0x1e, 0x00,
+};
+static const u8 a57_hx8394f_truly_on_22[] = {
+	0xb2, 0x00, 0x80, 0x64, 0x0e, 0x0d, 0x2f, 0x00, 0x00, 0x00, 0x00, 0xc0,
+	0x18,
+};
+static const u8 a57_hx8394f_truly_on_23[] = {
+	0x29, 0x00,
+};
+
+static const struct oppo_panel_cmd a57_hx8394f_truly_on[] = {
+	{ .data = a57_hx8394f_truly_on_0, .len = 4, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_hx8394f_truly_on_1, .len = 11, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_hx8394f_truly_on_2, .len = 7, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_hx8394f_truly_on_3, .len = 7, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_hx8394f_truly_on_4, .len = 22, .delay_ms = 5, .dcs0 = false },
+	{ .data = a57_hx8394f_truly_on_5, .len = 3, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_hx8394f_truly_on_6, .len = 34, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_hx8394f_truly_on_7, .len = 45, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_hx8394f_truly_on_8, .len = 45, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_hx8394f_truly_on_9, .len = 59, .delay_ms = 20, .dcs0 = false },
+	{ .data = a57_hx8394f_truly_on_10, .len = 2, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_hx8394f_truly_on_11, .len = 3, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_hx8394f_truly_on_12, .len = 2, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_hx8394f_truly_on_13, .len = 2, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_hx8394f_truly_on_14, .len = 2, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_hx8394f_truly_on_15, .len = 2, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_hx8394f_truly_on_16, .len = 2, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_hx8394f_truly_on_17, .len = 2, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_hx8394f_truly_on_18, .len = 2, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_hx8394f_truly_on_19, .len = 2, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_hx8394f_truly_on_20, .len = 2, .delay_ms = 120, .dcs0 = true },
+	{ .data = a57_hx8394f_truly_on_21, .len = 8, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_hx8394f_truly_on_22, .len = 13, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_hx8394f_truly_on_23, .len = 2, .delay_ms = 10, .dcs0 = true },
+};
+
+static const u8 a57_hx8394f_truly_off_0[] = {
+	0x28, 0x00,
+};
+static const u8 a57_hx8394f_truly_off_1[] = {
+	0xb0, 0x00, 0x11, 0x7c, 0x0b,
+};
+static const u8 a57_hx8394f_truly_off_2[] = {
+	0x10, 0x00,
+};
+
+static const struct oppo_panel_cmd a57_hx8394f_truly_off[] = {
+	{ .data = a57_hx8394f_truly_off_0, .len = 2, .delay_ms = 20, .dcs0 = true },
+	{ .data = a57_hx8394f_truly_off_1, .len = 5, .delay_ms = 50, .dcs0 = false },
+	{ .data = a57_hx8394f_truly_off_2, .len = 2, .delay_ms = 100, .dcs0 = true },
+};
+
+static const struct drm_display_mode a57_hx8394f_truly_mode = {
+	.clock = 80076,
+	.hdisplay = 720,
+	.hsync_start = 720 + 148,
+	.hsync_end = 720 + 148 + 10,
+	.htotal = 720 + 148 + 10 + 140,
+	.vdisplay = 1280,
+	.vsync_start = 1280 + 15,
+	.vsync_end = 1280 + 15 + 4,
+	.vtotal = 1280 + 15 + 4 + 12,
+	.width_mm = 65,
+	.height_mm = 115,
+	.type = DRM_MODE_TYPE_DRIVER | DRM_MODE_TYPE_PREFERRED,
+};
+
+/* truly_hx8394f_new: generated from 4.19 src_419dts/dsi-panel-oppo16061truly_hx8394f_new_720p_video.dtsi */
+static const u8 a57_hx8394f_truly_new_on_0[] = {
+	0xb9, 0xff, 0x83, 0x94,
+};
+static const u8 a57_hx8394f_truly_new_on_1[] = {
+	0xba, 0x63, 0x03, 0x68, 0x6b, 0xb2, 0xc0,
+};
+static const u8 a57_hx8394f_truly_new_on_2[] = {
+	0xb1, 0x48, 0x0d, 0x6d, 0x09, 0x32, 0x44, 0x71, 0x71, 0x4d, 0x43,
+};
+static const u8 a57_hx8394f_truly_new_on_3[] = {
+	0xb2, 0x00, 0x80, 0x64, 0x05, 0x07,
+};
+static const u8 a57_hx8394f_truly_new_on_4[] = {
+	0xb4, 0x26, 0x76, 0x26, 0x76, 0x26, 0x26, 0x05, 0x10, 0x86, 0x75, 0x00,
+	0x3f, 0x26, 0x76, 0x26, 0x76, 0x26, 0x26, 0x05, 0x10, 0x86,
+};
+static const u8 a57_hx8394f_truly_new_on_5[] = {
+	0xd3, 0x00, 0x00, 0x06, 0x06, 0x01, 0x01, 0x10, 0x10, 0x32, 0x10, 0x00,
+	0x00, 0x00, 0x32, 0x15, 0x04, 0x05, 0x04, 0x32, 0x15, 0x14, 0x05, 0x14,
+	0x37, 0x33, 0x04, 0x04, 0x37, 0x00, 0x00, 0x47, 0x05, 0x40,
+};
+static const u8 a57_hx8394f_truly_new_on_6[] = {
+	0xd5, 0x18, 0x18, 0x25, 0x24, 0x27, 0x26, 0x11, 0x10, 0x15, 0x14, 0x13,
+	0x12, 0x17, 0x16, 0x01, 0x00, 0x18, 0x18, 0x18, 0x18, 0x18, 0x18, 0x18,
+	0x18, 0x18, 0x18, 0x05, 0x04, 0x03, 0x02, 0x07, 0x06, 0x18, 0x18, 0x18,
+	0x18, 0x21, 0x20, 0x23, 0x22, 0x18, 0x18, 0x18, 0x18,
+};
+static const u8 a57_hx8394f_truly_new_on_7[] = {
+	0xd6, 0x18, 0x18, 0x22, 0x23, 0x20, 0x21, 0x12, 0x13, 0x16, 0x17, 0x10,
+	0x11, 0x14, 0x15, 0x06, 0x07, 0x18, 0x18, 0x18, 0x18, 0x18, 0x18, 0x18,
+	0x18, 0x18, 0x18, 0x02, 0x03, 0x04, 0x05, 0x00, 0x01, 0x18, 0x18, 0x18,
+	0x18, 0x26, 0x27, 0x24, 0x25, 0x18, 0x18, 0x18, 0x18,
+};
+static const u8 a57_hx8394f_truly_new_on_8[] = {
+	0xe0, 0x08, 0x2b, 0x2f, 0x35, 0x38, 0x3b, 0x3d, 0x3b, 0x78, 0x85, 0x93,
+	0x8f, 0x96, 0xa3, 0xa5, 0xa7, 0xb3, 0xb1, 0xab, 0xba, 0xc7, 0x62, 0x60,
+	0x64, 0x67, 0x6a, 0x71, 0x7b, 0x7f, 0x00, 0x2b, 0x2f, 0x35, 0x38, 0x3b,
+	0x3d, 0x3b, 0x78, 0x85, 0x92, 0x8e, 0x97, 0xa3, 0xa4, 0xa7, 0xb2, 0xb1,
+	0xac, 0xb8, 0xc7, 0x62, 0x60, 0x64, 0x68, 0x6b, 0x72, 0x7b, 0x7f,
+};
+static const u8 a57_hx8394f_truly_new_on_9[] = {
+	0xcc, 0x07,
+};
+static const u8 a57_hx8394f_truly_new_on_10[] = {
+	0xc0, 0x1f, 0x31,
+};
+static const u8 a57_hx8394f_truly_new_on_11[] = {
+	0xd4, 0x02,
+};
+static const u8 a57_hx8394f_truly_new_on_12[] = {
+	0xbd, 0x01,
+};
+static const u8 a57_hx8394f_truly_new_on_13[] = {
+	0xb1, 0x00,
+};
+static const u8 a57_hx8394f_truly_new_on_14[] = {
+	0xbd, 0x00,
+};
+static const u8 a57_hx8394f_truly_new_on_15[] = {
+	0xbc, 0x01,
+};
+static const u8 a57_hx8394f_truly_new_on_16[] = {
+	0xbd, 0x00,
+};
+static const u8 a57_hx8394f_truly_new_on_17[] = {
+	0xc6, 0xef,
+};
+static const u8 a57_hx8394f_truly_new_on_18[] = {
+	0xc9, 0x13, 0x00, 0x0a, 0x0c, 0xb1, 0x0c, 0x00,
+};
+static const u8 a57_hx8394f_truly_new_on_19[] = {
+	0x51, 0xff,
+};
+static const u8 a57_hx8394f_truly_new_on_20[] = {
+	0x53, 0x24,
+};
+static const u8 a57_hx8394f_truly_new_on_21[] = {
+	0x55, 0x01,
+};
+static const u8 a57_hx8394f_truly_new_on_22[] = {
+	0x35, 0x00,
+};
+static const u8 a57_hx8394f_truly_new_on_23[] = {
+	0x11, 0x00,
+};
+static const u8 a57_hx8394f_truly_new_on_24[] = {
+	0x29, 0x00,
+};
+
+static const struct oppo_panel_cmd a57_hx8394f_truly_new_on[] = {
+	{ .data = a57_hx8394f_truly_new_on_0, .len = 4, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_hx8394f_truly_new_on_1, .len = 7, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_hx8394f_truly_new_on_2, .len = 11, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_hx8394f_truly_new_on_3, .len = 6, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_hx8394f_truly_new_on_4, .len = 22, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_hx8394f_truly_new_on_5, .len = 34, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_hx8394f_truly_new_on_6, .len = 45, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_hx8394f_truly_new_on_7, .len = 45, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_hx8394f_truly_new_on_8, .len = 59, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_hx8394f_truly_new_on_9, .len = 2, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_hx8394f_truly_new_on_10, .len = 3, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_hx8394f_truly_new_on_11, .len = 2, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_hx8394f_truly_new_on_12, .len = 2, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_hx8394f_truly_new_on_13, .len = 2, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_hx8394f_truly_new_on_14, .len = 2, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_hx8394f_truly_new_on_15, .len = 2, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_hx8394f_truly_new_on_16, .len = 2, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_hx8394f_truly_new_on_17, .len = 2, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_hx8394f_truly_new_on_18, .len = 8, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_hx8394f_truly_new_on_19, .len = 2, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_hx8394f_truly_new_on_20, .len = 2, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_hx8394f_truly_new_on_21, .len = 2, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_hx8394f_truly_new_on_22, .len = 2, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_hx8394f_truly_new_on_23, .len = 2, .delay_ms = 120, .dcs0 = true },
+	{ .data = a57_hx8394f_truly_new_on_24, .len = 2, .delay_ms = 20, .dcs0 = true },
+};
+
+static const u8 a57_hx8394f_truly_new_off_0[] = {
+	0x28, 0x00,
+};
+static const u8 a57_hx8394f_truly_new_off_1[] = {
+	0xb0, 0x00, 0x11, 0x7c, 0x0b,
+};
+static const u8 a57_hx8394f_truly_new_off_2[] = {
+	0x10, 0x00,
+};
+
+static const struct oppo_panel_cmd a57_hx8394f_truly_new_off[] = {
+	{ .data = a57_hx8394f_truly_new_off_0, .len = 2, .delay_ms = 20, .dcs0 = true },
+	{ .data = a57_hx8394f_truly_new_off_1, .len = 5, .delay_ms = 50, .dcs0 = false },
+	{ .data = a57_hx8394f_truly_new_off_2, .len = 2, .delay_ms = 100, .dcs0 = true },
+};
+
+static const struct drm_display_mode a57_hx8394f_truly_new_mode = {
+	.clock = 80076,
+	.hdisplay = 720,
+	.hsync_start = 720 + 148,
+	.hsync_end = 720 + 148 + 10,
+	.htotal = 720 + 148 + 10 + 140,
+	.vdisplay = 1280,
+	.vsync_start = 1280 + 15,
+	.vsync_end = 1280 + 15 + 4,
+	.vtotal = 1280 + 15 + 4 + 12,
+	.width_mm = 65,
+	.height_mm = 115,
+	.type = DRM_MODE_TYPE_DRIVER | DRM_MODE_TYPE_PREFERRED,
+};
+
+/* truly_nt35521s: generated from 4.19 src_419dts/dsi-panel-dsi-panel-oppo16061truly_nt35521s_720p_video.dtsi */
+static const u8 a57_nt35521s_truly_on_0[] = {
+	0xf0, 0x55, 0xaa, 0x52, 0x08, 0x00,
+};
+static const u8 a57_nt35521s_truly_on_1[] = {
+	0xd6, 0x22,
+};
+static const u8 a57_nt35521s_truly_on_2[] = {
+	0xd5, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00,
+	0x00, 0x00,
+};
+static const u8 a57_nt35521s_truly_on_3[] = {
+	0x6f, 0x02,
+};
+static const u8 a57_nt35521s_truly_on_4[] = {
+	0xb8, 0x00, 0x00, 0x00, 0x00,
+};
+static const u8 a57_nt35521s_truly_on_5[] = {
+	0xb1, 0x68, 0x27,
+};
+static const u8 a57_nt35521s_truly_on_6[] = {
+	0xbd, 0x01, 0xa3, 0x20, 0x10, 0x01,
+};
+static const u8 a57_nt35521s_truly_on_7[] = {
+	0xbb, 0x44, 0x44,
+};
+static const u8 a57_nt35521s_truly_on_8[] = {
+	0xbc, 0x00, 0x00,
+};
+static const u8 a57_nt35521s_truly_on_9[] = {
+	0xb6, 0x01,
+};
+static const u8 a57_nt35521s_truly_on_10[] = {
+	0xc8, 0x83,
+};
+static const u8 a57_nt35521s_truly_on_11[] = {
+	0xf0, 0x55, 0xaa, 0x52, 0x08, 0x01,
+};
+static const u8 a57_nt35521s_truly_on_12[] = {
+	0xb0, 0x0f, 0x0f,
+};
+static const u8 a57_nt35521s_truly_on_13[] = {
+	0xb1, 0x0f, 0x0f,
+};
+static const u8 a57_nt35521s_truly_on_14[] = {
+	0xce, 0x66,
+};
+static const u8 a57_nt35521s_truly_on_15[] = {
+	0xc0, 0x0c,
+};
+static const u8 a57_nt35521s_truly_on_16[] = {
+	0xb5, 0x04, 0x04,
+};
+static const u8 a57_nt35521s_truly_on_17[] = {
+	0xb3, 0x28, 0x28,
+};
+static const u8 a57_nt35521s_truly_on_18[] = {
+	0xb4, 0x19, 0x19,
+};
+static const u8 a57_nt35521s_truly_on_19[] = {
+	0xb9, 0x35, 0x35,
+};
+static const u8 a57_nt35521s_truly_on_20[] = {
+	0xba, 0x25, 0x25,
+};
+static const u8 a57_nt35521s_truly_on_21[] = {
+	0xbc, 0x68, 0x00,
+};
+static const u8 a57_nt35521s_truly_on_22[] = {
+	0xbd, 0x68, 0x00,
+};
+static const u8 a57_nt35521s_truly_on_23[] = {
+	0xca, 0x00,
+};
+static const u8 a57_nt35521s_truly_on_24[] = {
+	0xf0, 0x55, 0xaa, 0x52, 0x08, 0x02,
+};
+static const u8 a57_nt35521s_truly_on_25[] = {
+	0xed, 0x01,
+};
+static const u8 a57_nt35521s_truly_on_26[] = {
+	0xef, 0x11, 0x0d, 0x16, 0x19,
+};
+static const u8 a57_nt35521s_truly_on_27[] = {
+	0xf0, 0x55, 0xaa, 0x52, 0x08, 0x06,
+};
+static const u8 a57_nt35521s_truly_on_28[] = {
+	0xb0, 0x2e, 0x09,
+};
+static const u8 a57_nt35521s_truly_on_29[] = {
+	0xb1, 0x0b, 0x23,
+};
+static const u8 a57_nt35521s_truly_on_30[] = {
+	0xb2, 0x1d, 0x25,
+};
+static const u8 a57_nt35521s_truly_on_31[] = {
+	0xb3, 0x1f, 0x11,
+};
+static const u8 a57_nt35521s_truly_on_32[] = {
+	0xb4, 0x2e, 0x2e,
+};
+static const u8 a57_nt35521s_truly_on_33[] = {
+	0xb5, 0x2e, 0x17,
+};
+static const u8 a57_nt35521s_truly_on_34[] = {
+	0xb6, 0x13, 0x19,
+};
+static const u8 a57_nt35521s_truly_on_35[] = {
+	0xb7, 0x2e, 0x2e,
+};
+static const u8 a57_nt35521s_truly_on_36[] = {
+	0xb8, 0x01, 0x03,
+};
+static const u8 a57_nt35521s_truly_on_37[] = {
+	0xb9, 0x2e, 0x2e,
+};
+static const u8 a57_nt35521s_truly_on_38[] = {
+	0xba, 0x2e, 0x2e,
+};
+static const u8 a57_nt35521s_truly_on_39[] = {
+	0xbb, 0x02, 0x00,
+};
+static const u8 a57_nt35521s_truly_on_40[] = {
+	0xbc, 0x2e, 0x2e,
+};
+static const u8 a57_nt35521s_truly_on_41[] = {
+	0xbd, 0x18, 0x12,
+};
+static const u8 a57_nt35521s_truly_on_42[] = {
+	0xbe, 0x16, 0x2e,
+};
+static const u8 a57_nt35521s_truly_on_43[] = {
+	0xbf, 0x2e, 0x2e,
+};
+static const u8 a57_nt35521s_truly_on_44[] = {
+	0xc0, 0x10, 0x1e,
+};
+static const u8 a57_nt35521s_truly_on_45[] = {
+	0xc1, 0x24, 0x1c,
+};
+static const u8 a57_nt35521s_truly_on_46[] = {
+	0xc2, 0x22, 0x0a,
+};
+static const u8 a57_nt35521s_truly_on_47[] = {
+	0xc3, 0x08, 0x2e,
+};
+static const u8 a57_nt35521s_truly_on_48[] = {
+	0xe5, 0x2e, 0x2e,
+};
+static const u8 a57_nt35521s_truly_on_49[] = {
+	0xc4, 0x2e, 0x02,
+};
+static const u8 a57_nt35521s_truly_on_50[] = {
+	0xc5, 0x00, 0x24,
+};
+static const u8 a57_nt35521s_truly_on_51[] = {
+	0xc6, 0x1e, 0x22,
+};
+static const u8 a57_nt35521s_truly_on_52[] = {
+	0xc7, 0x1c, 0x18,
+};
+static const u8 a57_nt35521s_truly_on_53[] = {
+	0xc8, 0x2e, 0x2e,
+};
+static const u8 a57_nt35521s_truly_on_54[] = {
+	0xc9, 0x2e, 0x12,
+};
+static const u8 a57_nt35521s_truly_on_55[] = {
+	0xca, 0x16, 0x10,
+};
+static const u8 a57_nt35521s_truly_on_56[] = {
+	0xcb, 0x2e, 0x2e,
+};
+static const u8 a57_nt35521s_truly_on_57[] = {
+	0xcc, 0x0a, 0x08,
+};
+static const u8 a57_nt35521s_truly_on_58[] = {
+	0xcd, 0x2e, 0x2e,
+};
+static const u8 a57_nt35521s_truly_on_59[] = {
+	0xce, 0x2e, 0x2e,
+};
+static const u8 a57_nt35521s_truly_on_60[] = {
+	0xcf, 0x09, 0x0b,
+};
+static const u8 a57_nt35521s_truly_on_61[] = {
+	0xd0, 0x2e, 0x2e,
+};
+static const u8 a57_nt35521s_truly_on_62[] = {
+	0xd1, 0x11, 0x17,
+};
+static const u8 a57_nt35521s_truly_on_63[] = {
+	0xd2, 0x13, 0x2e,
+};
+static const u8 a57_nt35521s_truly_on_64[] = {
+	0xd3, 0x2e, 0x2e,
+};
+static const u8 a57_nt35521s_truly_on_65[] = {
+	0xd4, 0x19, 0x1d,
+};
+static const u8 a57_nt35521s_truly_on_66[] = {
+	0xd5, 0x23, 0x1f,
+};
+static const u8 a57_nt35521s_truly_on_67[] = {
+	0xd6, 0x25, 0x01,
+};
+static const u8 a57_nt35521s_truly_on_68[] = {
+	0xd7, 0x03, 0x2e,
+};
+static const u8 a57_nt35521s_truly_on_69[] = {
+	0xe6, 0x2e, 0x2e,
+};
+static const u8 a57_nt35521s_truly_on_70[] = {
+	0xd8, 0x00, 0x00, 0x00, 0x00, 0x00,
+};
+static const u8 a57_nt35521s_truly_on_71[] = {
+	0xd9, 0x00, 0x00, 0x00, 0x00, 0x00,
+};
+static const u8 a57_nt35521s_truly_on_72[] = {
+	0xe7, 0x00,
+};
+static const u8 a57_nt35521s_truly_on_73[] = {
+	0xf0, 0x55, 0xaa, 0x52, 0x08, 0x05,
+};
+static const u8 a57_nt35521s_truly_on_74[] = {
+	0xb0, 0x17, 0x06,
+};
+static const u8 a57_nt35521s_truly_on_75[] = {
+	0xb1, 0x17, 0x06,
+};
+static const u8 a57_nt35521s_truly_on_76[] = {
+	0xb2, 0x17, 0x06,
+};
+static const u8 a57_nt35521s_truly_on_77[] = {
+	0xb3, 0x17, 0x06,
+};
+static const u8 a57_nt35521s_truly_on_78[] = {
+	0xb4, 0x17, 0x06,
+};
+static const u8 a57_nt35521s_truly_on_79[] = {
+	0xb5, 0x17, 0x06,
+};
+static const u8 a57_nt35521s_truly_on_80[] = {
+	0xb6, 0x17, 0x06,
+};
+static const u8 a57_nt35521s_truly_on_81[] = {
+	0xb7, 0x17, 0x06,
+};
+static const u8 a57_nt35521s_truly_on_82[] = {
+	0xb8, 0x00,
+};
+static const u8 a57_nt35521s_truly_on_83[] = {
+	0xb9, 0x00, 0x03,
+};
+static const u8 a57_nt35521s_truly_on_84[] = {
+	0xba, 0x00, 0x03,
+};
+static const u8 a57_nt35521s_truly_on_85[] = {
+	0xbb, 0x00, 0x00,
+};
+static const u8 a57_nt35521s_truly_on_86[] = {
+	0xbc, 0x00, 0x01,
+};
+static const u8 a57_nt35521s_truly_on_87[] = {
+	0xbd, 0x0f, 0x03, 0x03, 0x00, 0x03,
+};
+static const u8 a57_nt35521s_truly_on_88[] = {
+	0xc0, 0x07,
+};
+static const u8 a57_nt35521s_truly_on_89[] = {
+	0xc1, 0x05,
+};
+static const u8 a57_nt35521s_truly_on_90[] = {
+	0xc4, 0x82,
+};
+static const u8 a57_nt35521s_truly_on_91[] = {
+	0xc5, 0x80,
+};
+static const u8 a57_nt35521s_truly_on_92[] = {
+	0xc8, 0x03, 0x20,
+};
+static const u8 a57_nt35521s_truly_on_93[] = {
+	0xc9, 0x01, 0x21,
+};
+static const u8 a57_nt35521s_truly_on_94[] = {
+	0xca, 0x03, 0x20,
+};
+static const u8 a57_nt35521s_truly_on_95[] = {
+	0xcb, 0x07, 0x20,
+};
+static const u8 a57_nt35521s_truly_on_96[] = {
+	0xd1, 0x03, 0x05, 0x00, 0x05, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00,
+};
+static const u8 a57_nt35521s_truly_on_97[] = {
+	0xd2, 0x03, 0x05, 0x00, 0x03, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00,
+};
+static const u8 a57_nt35521s_truly_on_98[] = {
+	0xd3, 0x03, 0x05, 0x04, 0x05, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00,
+};
+static const u8 a57_nt35521s_truly_on_99[] = {
+	0xd4, 0x03, 0x05, 0x04, 0x03, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00,
+};
+static const u8 a57_nt35521s_truly_on_100[] = {
+	0xe5, 0x06,
+};
+static const u8 a57_nt35521s_truly_on_101[] = {
+	0xe6, 0x06,
+};
+static const u8 a57_nt35521s_truly_on_102[] = {
+	0xe7, 0x06,
+};
+static const u8 a57_nt35521s_truly_on_103[] = {
+	0xe8, 0x06,
+};
+static const u8 a57_nt35521s_truly_on_104[] = {
+	0xe9, 0x0a,
+};
+static const u8 a57_nt35521s_truly_on_105[] = {
+	0xea, 0x06,
+};
+static const u8 a57_nt35521s_truly_on_106[] = {
+	0xeb, 0x06,
+};
+static const u8 a57_nt35521s_truly_on_107[] = {
+	0xec, 0x06,
+};
+static const u8 a57_nt35521s_truly_on_108[] = {
+	0xed, 0x30,
+};
+static const u8 a57_nt35521s_truly_on_109[] = {
+	0xf0, 0x55, 0xaa, 0x52, 0x08, 0x03,
+};
+static const u8 a57_nt35521s_truly_on_110[] = {
+	0xb0, 0x00, 0x00,
+};
+static const u8 a57_nt35521s_truly_on_111[] = {
+	0xb1, 0x00, 0x00,
+};
+static const u8 a57_nt35521s_truly_on_112[] = {
+	0xb2, 0x04, 0x00, 0x40, 0x01, 0x58,
+};
+static const u8 a57_nt35521s_truly_on_113[] = {
+	0xb3, 0x04, 0x00, 0x40, 0x01, 0x58,
+};
+static const u8 a57_nt35521s_truly_on_114[] = {
+	0xb6, 0x04, 0x00, 0x46, 0x01, 0x68,
+};
+static const u8 a57_nt35521s_truly_on_115[] = {
+	0xb7, 0x04, 0x00, 0x46, 0x01, 0x68,
+};
+static const u8 a57_nt35521s_truly_on_116[] = {
+	0xba, 0x44, 0x00, 0x46, 0x01, 0x55,
+};
+static const u8 a57_nt35521s_truly_on_117[] = {
+	0xbb, 0x44, 0x00, 0x46, 0x01, 0x55,
+};
+static const u8 a57_nt35521s_truly_on_118[] = {
+	0xbc, 0x53, 0x00, 0x15, 0x00, 0x48,
+};
+static const u8 a57_nt35521s_truly_on_119[] = {
+	0xbd, 0x53, 0x00, 0x15, 0x00, 0x48,
+};
+static const u8 a57_nt35521s_truly_on_120[] = {
+	0x51, 0xff,
+};
+static const u8 a57_nt35521s_truly_on_121[] = {
+	0x53, 0x24,
+};
+static const u8 a57_nt35521s_truly_on_122[] = {
+	0x55, 0x01,
+};
+static const u8 a57_nt35521s_truly_on_123[] = {
+	0x11, 0x00,
+};
+static const u8 a57_nt35521s_truly_on_124[] = {
+	0x29, 0x00,
+};
+
+static const struct oppo_panel_cmd a57_nt35521s_truly_on[] = {
+	{ .data = a57_nt35521s_truly_on_0, .len = 6, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_truly_on_1, .len = 2, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_truly_on_2, .len = 14, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_truly_on_3, .len = 2, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_truly_on_4, .len = 5, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_truly_on_5, .len = 3, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_truly_on_6, .len = 6, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_truly_on_7, .len = 3, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_truly_on_8, .len = 3, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_truly_on_9, .len = 2, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_truly_on_10, .len = 2, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_truly_on_11, .len = 6, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_truly_on_12, .len = 3, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_truly_on_13, .len = 3, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_truly_on_14, .len = 2, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_truly_on_15, .len = 2, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_truly_on_16, .len = 3, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_truly_on_17, .len = 3, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_truly_on_18, .len = 3, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_truly_on_19, .len = 3, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_truly_on_20, .len = 3, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_truly_on_21, .len = 3, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_truly_on_22, .len = 3, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_truly_on_23, .len = 2, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_truly_on_24, .len = 6, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_truly_on_25, .len = 2, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_truly_on_26, .len = 5, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_truly_on_27, .len = 6, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_truly_on_28, .len = 3, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_truly_on_29, .len = 3, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_truly_on_30, .len = 3, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_truly_on_31, .len = 3, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_truly_on_32, .len = 3, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_truly_on_33, .len = 3, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_truly_on_34, .len = 3, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_truly_on_35, .len = 3, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_truly_on_36, .len = 3, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_truly_on_37, .len = 3, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_truly_on_38, .len = 3, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_truly_on_39, .len = 3, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_truly_on_40, .len = 3, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_truly_on_41, .len = 3, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_truly_on_42, .len = 3, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_truly_on_43, .len = 3, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_truly_on_44, .len = 3, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_truly_on_45, .len = 3, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_truly_on_46, .len = 3, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_truly_on_47, .len = 3, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_truly_on_48, .len = 3, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_truly_on_49, .len = 3, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_truly_on_50, .len = 3, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_truly_on_51, .len = 3, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_truly_on_52, .len = 3, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_truly_on_53, .len = 3, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_truly_on_54, .len = 3, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_truly_on_55, .len = 3, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_truly_on_56, .len = 3, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_truly_on_57, .len = 3, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_truly_on_58, .len = 3, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_truly_on_59, .len = 3, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_truly_on_60, .len = 3, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_truly_on_61, .len = 3, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_truly_on_62, .len = 3, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_truly_on_63, .len = 3, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_truly_on_64, .len = 3, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_truly_on_65, .len = 3, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_truly_on_66, .len = 3, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_truly_on_67, .len = 3, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_truly_on_68, .len = 3, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_truly_on_69, .len = 3, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_truly_on_70, .len = 6, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_truly_on_71, .len = 6, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_truly_on_72, .len = 2, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_truly_on_73, .len = 6, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_truly_on_74, .len = 3, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_truly_on_75, .len = 3, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_truly_on_76, .len = 3, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_truly_on_77, .len = 3, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_truly_on_78, .len = 3, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_truly_on_79, .len = 3, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_truly_on_80, .len = 3, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_truly_on_81, .len = 3, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_truly_on_82, .len = 2, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_truly_on_83, .len = 3, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_truly_on_84, .len = 3, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_truly_on_85, .len = 3, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_truly_on_86, .len = 3, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_truly_on_87, .len = 6, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_truly_on_88, .len = 2, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_truly_on_89, .len = 2, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_truly_on_90, .len = 2, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_truly_on_91, .len = 2, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_truly_on_92, .len = 3, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_truly_on_93, .len = 3, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_truly_on_94, .len = 3, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_truly_on_95, .len = 3, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_truly_on_96, .len = 12, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_truly_on_97, .len = 12, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_truly_on_98, .len = 12, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_truly_on_99, .len = 12, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_truly_on_100, .len = 2, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_truly_on_101, .len = 2, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_truly_on_102, .len = 2, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_truly_on_103, .len = 2, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_truly_on_104, .len = 2, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_truly_on_105, .len = 2, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_truly_on_106, .len = 2, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_truly_on_107, .len = 2, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_truly_on_108, .len = 2, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_truly_on_109, .len = 6, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_truly_on_110, .len = 3, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_truly_on_111, .len = 3, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_truly_on_112, .len = 6, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_truly_on_113, .len = 6, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_truly_on_114, .len = 6, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_truly_on_115, .len = 6, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_truly_on_116, .len = 6, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_truly_on_117, .len = 6, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_truly_on_118, .len = 6, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_truly_on_119, .len = 6, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_truly_on_120, .len = 2, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_truly_on_121, .len = 2, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_truly_on_122, .len = 2, .delay_ms = 0, .dcs0 = false },
+	{ .data = a57_nt35521s_truly_on_123, .len = 2, .delay_ms = 120, .dcs0 = true },
+	{ .data = a57_nt35521s_truly_on_124, .len = 2, .delay_ms = 10, .dcs0 = true },
+};
+
+static const u8 a57_nt35521s_truly_off_0[] = {
+	0x28, 0x00,
+};
+static const u8 a57_nt35521s_truly_off_1[] = {
+	0x10, 0x00,
+};
+
+static const struct oppo_panel_cmd a57_nt35521s_truly_off[] = {
+	{ .data = a57_nt35521s_truly_off_0, .len = 2, .delay_ms = 50, .dcs0 = true },
+	{ .data = a57_nt35521s_truly_off_1, .len = 2, .delay_ms = 100, .dcs0 = true },
+};
+
+static const struct drm_display_mode a57_nt35521s_truly_mode = {
+	.clock = 85674,
+	.hdisplay = 720,
+	.hsync_start = 720 + 174,
+	.hsync_end = 720 + 174 + 12,
+	.htotal = 720 + 174 + 12 + 184,
+	.vdisplay = 1280,
+	.vsync_start = 1280 + 14,
+	.vsync_end = 1280 + 14 + 1,
+	.vtotal = 1280 + 14 + 1 + 15,
+	.width_mm = 65,
+	.height_mm = 115,
+	.type = DRM_MODE_TYPE_DRIVER | DRM_MODE_TYPE_PREFERRED,
+};
+
 static const struct a57_panel_variant a57_panel_variants[] = {
+	/*
+	 * 4.19 全量面板变体（从 oppo-msm8937/dsi-panel-oppo16061*_720p_video.dtsi
+	 * 的 on/off command 逐字节移植）。匹配串取 4.19 节点名
+	 * （cmdline: mdss_mdp.panel=1:dsi:0:qcom,mdss_dsi_<name>:...）的片段，
+	 * 越具体的必须排在越前面：B8 的节点名
+	 *   qcom,mdss_dsi_oppo16061boe_nt35521s_b8_720p_video
+	 * 同时含有 "boe_nt35521s"，泛化的 "nt35521s" 只能当兜底。
+	 */
+	{
+		.match = "boe_nt35521s_b8",
+		.on_cmds = a57_nt35521s_b8_on_cmds,
+		.on_len = ARRAY_SIZE(a57_nt35521s_b8_on_cmds),
+		.off_cmds = a57_nt35521s_b8_off_cmds,
+		.off_len = ARRAY_SIZE(a57_nt35521s_b8_off_cmds),
+		.mode = &a57_nt35521s_b8_mode,
+	},
+	{
+		.match = "truly_nt35521s",
+		.on_cmds = a57_nt35521s_truly_on_cmds,
+		.on_len = ARRAY_SIZE(a57_nt35521s_truly_on_cmds),
+		.off_cmds = a57_nt35521s_truly_off_cmds,
+		.off_len = ARRAY_SIZE(a57_nt35521s_truly_off_cmds),
+		.mode = &a57_nt35521s_truly_mode,
+	},
+	{
+		.match = "boe_nt35521s",
+		.on_cmds = a57_nt35521s_on_cmds,
+		.on_len = ARRAY_SIZE(a57_nt35521s_on_cmds),
+		.off_cmds = a57_nt35521s_off_cmds,
+		.off_len = ARRAY_SIZE(a57_nt35521s_off_cmds),
+		.mode = &a57_nt35521s_mode,
+	},
+	{
+		.match = "tianma_hx8394f",
+		.on_cmds = a57_hx8394f_tianma_on_cmds,
+		.on_len = ARRAY_SIZE(a57_hx8394f_tianma_on_cmds),
+		.off_cmds = a57_hx8394f_tianma_off_cmds,
+		.off_len = ARRAY_SIZE(a57_hx8394f_tianma_off_cmds),
+		.mode = &a57_hx8394f_tianma_mode,
+	},
+	{
+		.match = "truly_hx8394f_new",
+		.on_cmds = a57_hx8394f_truly_new_on_cmds,
+		.on_len = ARRAY_SIZE(a57_hx8394f_truly_new_on_cmds),
+		.off_cmds = a57_hx8394f_truly_new_off_cmds,
+		.off_len = ARRAY_SIZE(a57_hx8394f_truly_new_off_cmds),
+		.mode = &a57_hx8394f_truly_new_mode,
+	},
+	{
+		.match = "truly_hx8394f",
+		.on_cmds = a57_hx8394f_truly_on_cmds,
+		.on_len = ARRAY_SIZE(a57_hx8394f_truly_on_cmds),
+		.off_cmds = a57_hx8394f_truly_off_cmds,
+		.off_len = ARRAY_SIZE(a57_hx8394f_truly_off_cmds),
+		.mode = &a57_hx8394f_truly_mode,
+	},
+	{
+		.match = "boe_hx8394f",
+		.on_cmds = a57_hx8394f_on_cmds,
+		.on_len = ARRAY_SIZE(a57_hx8394f_on_cmds),
+		.off_cmds = a57_hx8394f_off_cmds,
+		.off_len = ARRAY_SIZE(a57_hx8394f_off_cmds),
+		.mode = &a57_hx8394f_mode,
+	},
+	/* 兜底：cmdline 只写 nt35521s / hx8394f 时 */
 	{
 		.match = "nt35521s",
 		.on_cmds = a57_nt35521s_on_cmds,
@@ -908,7 +2400,6 @@ static const struct a57_panel_variant a57_panel_variants[] = {
 		.mode = &a57_hx8394f_mode,
 	},
 };
-
 static const struct a57_panel_variant *a57_pick_variant(struct device *dev)
 {
 	int i;
