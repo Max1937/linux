@@ -609,7 +609,17 @@
 		};
 	};
 
-	soc: soc@0 {
+	/*
+	 * 名字刻意保持 4.9/4.19 vendor 内核的写法（soc / sdhci@NNNN）：
+	 * LOS 22.1 的 fstab 和 init 脚本里全是
+	 *   /dev/block/platform/soc/7824900.sdhci/by-name/...
+	 *   wait /dev/block/platform/soc/${ro.boot.bootdevice}
+	 * 之类的路径，mainline 原来叫 soc@0 / mmc@NNNN，会让孩子找不到
+	 * 分区、init 里 symlink /dev/block/bootdevice 也失败。
+	 * of_device_make_bus_id() 用 "地址.节点名" 生成平台设备名，
+	 * 所以节点名必须和 vendor 一致。
+	 */
+	soc: soc {
 		compatible = "simple-bus";
 		ranges = <0 0 0 0xffffffff>;
 		#address-cells = <1>;
@@ -1840,7 +1850,7 @@
 			};
 		};
 
-		sdhc_1: mmc@7824900 {
+		sdhc_1: sdhci@7824900 {
 			compatible = "qcom,sdhci-msm-v4";
 			reg = <0x07824900 0x500>,
 			      <0x07824000 0x800>;
@@ -1870,7 +1880,7 @@
 			status = "disabled";
 		};
 
-		sdhc_2: mmc@7864900 {
+		sdhc_2: sdhci@7864900 {
 			compatible = "qcom,sdhci-msm-v4";
 			reg = <0x07864900 0x500>,
 			      <0x07864000 0x800>;
