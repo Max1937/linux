@@ -46,15 +46,25 @@ jobs:
           set -o pipefail
           export CCACHE_DIR=$HOME/.cache/ccache
           make -j"$(nproc)" ARCH=arm64 CROSS_COMPILE=aarch64-linux-gnu- CC="ccache aarch64-linux-gnu-gcc" HOSTCC="ccache gcc" Image.gz modules 2>&1 | tee build.log
+          # Android bootloader 要的是 Image.gz-dtb（4.19/7.3 同款：Image.gz 后面接 dtb）
+          cat arch/arm64/boot/Image.gz arch/arm64/boot/dts/qcom/msm8937-oppo-a57.dtb > arch/arm64/boot/Image.gz-dtb
+          # 把 314 个模块装出来打包（7.1.3 大部分驱动是 =m）
+          rm -rf out_modules && mkdir -p out_modules
+          make ARCH=arm64 CROSS_COMPILE=aarch64-linux-gnu- INSTALL_MOD_PATH="$PWD/out_modules" modules_install > /dev/null
+          tar -C out_modules -czf modules-7.1.3.tar.gz .
+          ls -l arch/arm64/boot/Image.gz-dtb modules-7.1.3.tar.gz
 
       - name: Upload artifacts
         if: always()
         uses: actions/upload-artifact@v4
         with:
           name: out-7.1.3
+          include-hidden-files: true
           path: |
             arch/arm64/boot/dts/qcom/msm8937-oppo-a57.dtb
             arch/arm64/boot/Image.gz
+            arch/arm64/boot/Image.gz-dtb
+            modules-7.1.3.tar.gz
             .config
             dtbs.log
             build.log
