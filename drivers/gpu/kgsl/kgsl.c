@@ -2607,7 +2607,7 @@ static int memdesc_sg_virt(struct kgsl_memdesc *memdesc, unsigned long useraddr)
 		goto out;
 	}
 
-	npages = get_user_pages(useraddr, sglen, write, pages, NULL);
+	npages = get_user_pages(useraddr, sglen, write, pages);
 	mmap_read_unlock(current->mm);
 
 	ret = (npages < 0) ? (int)npages : 0;
@@ -2915,7 +2915,7 @@ static long _gpuobj_map_dma_buf(struct kgsl_device *device,
 	 * cached or not in the memdesc. Assume uncached if dma_buf_get_flags
 	 * fails.
 	 */
-	dma_buf_get_flags(dmabuf, &flags);
+	/* mainline: dma_buf_get_flags() removed; treat as uncached */
 	if (flags & ION_FLAG_CACHED) {
 		entry->memdesc.flags |=
 			KGSL_CACHEMODE_WRITEBACK << KGSL_CACHEMODE_SHIFT;
@@ -3098,7 +3098,7 @@ static int kgsl_setup_dma_buf(struct kgsl_device *device,
 	 * HW manages coherency for IO coherent buffers.
 	 */
 	if (entry->memdesc.flags & KGSL_MEMFLAGS_IOCOHERENT)
-		attach->dma_map_attrs |= DMA_ATTR_SKIP_CPU_SYNC;
+		/* mainline: dma_buf_attachment has no dma_map_attrs */
 
 	meta->dmabuf = dmabuf;
 	meta->attach = attach;
@@ -4671,7 +4671,7 @@ kgsl_mmap_memstore(struct kgsl_device *device, struct vm_area_struct *vma)
 	if (vma->vm_flags & VM_WRITE)
 		return -EPERM;
 
-	vma->vm_flags &= ~VM_MAYWRITE;
+	vm_flags_clear(vma, VM_MAYWRITE);
 
 	if (memdesc->size  !=  vma_size) {
 		dev_err(device->dev,
@@ -5094,7 +5094,7 @@ static int kgsl_mmap(struct file *file, struct vm_area_struct *vma)
 	if (ret)
 		return ret;
 
-	vma->vm_flags |= entry->memdesc.ops->vmflags;
+	vm_flags_set(vma, entry->memdesc.ops->vmflags);
 
 	vma->vm_private_data = entry;
 
@@ -5266,7 +5266,6 @@ static int _register_device(struct kgsl_device *device)
 	}
 
 	device->dev->dma_mask = &dma_mask;
-	arch_setup_dma_ops(device->dev, 0, 0, NULL, false);
 
 	dev_set_drvdata(&device->pdev->dev, device);
 	return 0;
@@ -5406,31 +5405,12 @@ int kgsl_device_platform_probe(struct kgsl_device *device)
 	 * type shall update/apply the vote only to that CPU to
 	 * which IRQ's affinity is set to.
 	 */
-#ifdef CONFIG_SMP
-
-	device->pwrctrl.pm_qos_req_dma.type = PM_QOS_REQ_AFFINE_IRQ;
-	device->pwrctrl.pm_qos_req_dma.irq = device->pwrctrl.interrupt_num;
-
-#endif
-	pm_qos_add_request(&device->pwrctrl.pm_qos_req_dma,
-				PM_QOS_CPU_DMA_LATENCY,
+	cpu_latency_qos_add_request(&device->pwrctrl.pm_qos_req_dma,
 				PM_QOS_DEFAULT_VALUE);
 
-	if (device->pwrctrl.l2pc_cpus_mask) {
-		struct pm_qos_request *qos = &device->pwrctrl.l2pc_cpus_qos;
-
-		qos->type = PM_QOS_REQ_AFFINE_CORES;
-
-		cpumask_empty(&qos->cpus_affine);
-		for_each_possible_cpu(cpu) {
-			if ((1 << cpu) & device->pwrctrl.l2pc_cpus_mask)
-				cpumask_set_cpu(cpu, &qos->cpus_affine);
-		}
-
-		pm_qos_add_request(&device->pwrctrl.l2pc_cpus_qos,
-				PM_QOS_CPU_DMA_LATENCY,
+	if (device->pwrctrl.l2pc_cpus_mask)
+		cpu_latency_qos_add_request(&device->pwrctrl.l2pc_cpus_qos,
 				PM_QOS_DEFAULT_VALUE);
-	}
 
 	/* Initialize the snapshot engine */
 	kgsl_device_snapshot_init(device);
@@ -5467,9 +5447,9 @@ void kgsl_device_platform_remove(struct kgsl_device *device)
 
 	kgsl_pwrctrl_uninit_sysfs(device);
 
-	pm_qos_remove_request(&device->pwrctrl.pm_qos_req_dma);
+	cpu_latency_qos_remove_request(&device->pwrctrl.pm_qos_req_dma);
 	if (device->pwrctrl.l2pc_cpus_mask)
-		pm_qos_remove_request(&device->pwrctrl.l2pc_cpus_qos);
+		cpu_latency_qos_remove_request(&device->pwrctrl.l2pc_cpus_qos);
 
 	idr_destroy(&device->context_idr);
 	idr_destroy(&device->timelines);
@@ -5558,7 +5538,7 @@ static int __init kgsl_core_init(void)
 		goto err;
 	}
 
-	kgsl_driver.class = class_create(THIS_MODULE, "kgsl");
+	kgsl_driver.class = class_create("kgsl");
 
 	if (IS_ERR(kgsl_driver.class)) {
 		result = PTR_ERR(kgsl_driver.class);

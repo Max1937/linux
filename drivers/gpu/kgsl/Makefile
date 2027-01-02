@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: GPL-2.0-only
-ccflags-y += -I$(src) -I$(srctree)/$(src)/compat
+ccflags-y += -I$(src)
 
 msm_kgsl_core-y = \
 	kgsl.o \
