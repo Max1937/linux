@@ -87,6 +87,13 @@ static inline void proc_reclaim_notifier_unregister(struct notifier_block *nb) {
 #endif
 static inline int iommu_domain_set_attr(struct iommu_domain *d, int a, void *v) { return 0; }
 
+
+struct clk;
+static inline int clk_set_flags(struct clk *clk, unsigned long flags) { return 0; }
+#ifndef DOMAIN_ATTR_FAULT_MODEL_NO_STALL
+#define DOMAIN_ATTR_FAULT_MODEL_NO_STALL 0
+#endif
+
 /* vendor helper missing in mainline (fixed, was inserted 3x) */
 static inline int of_fdt_get_ddrtype(void) { return 0; }
 
