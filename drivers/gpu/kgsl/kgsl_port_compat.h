@@ -4,6 +4,8 @@
 
 #include <linux/kernel.h>
 #include <linux/mm.h>
+#include <linux/interrupt.h>
+#include <linux/io.h>
 
 #ifndef nth_page
 #define nth_page(page, n) ((page) + (n))
