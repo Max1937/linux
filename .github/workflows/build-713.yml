@@ -16,23 +16,34 @@ jobs:
       - name: Install dependencies
         run: |
           sudo apt-get update -qq
-          sudo apt-get install -y -qq build-essential bc bison flex libssl-dev libelf-dev device-tree-compiler gcc-aarch64-linux-gnu zip
+          sudo apt-get install -y -qq build-essential bc bison flex libssl-dev libelf-dev device-tree-compiler gcc-aarch64-linux-gnu zip ccache
+
+      - name: Restore ccache
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/ccache
+          key: ccache-713-${{ github.run_id }}
+          restore-keys: |
+            ccache-713-
 
       - name: Configure
         run: |
-          make ARCH=arm64 CROSS_COMPILE=aarch64-linux-gnu- msm8916_defconfig
+          export CCACHE_DIR=$HOME/.cache/ccache
+          make ARCH=arm64 CROSS_COMPILE=aarch64-linux-gnu- CC="ccache aarch64-linux-gnu-gcc" msm8916_defconfig
           grep -E '^CONFIG_(DRM_PANEL_MSM8916_GENERATED|DRM_PANEL_OPPO_A57|TOUCHSCREEN_GOODIX|LEDS_LM3697|DRM_MSM)' .config || true
 
       - name: Build dtbs
         run: |
           set -o pipefail
-          make -j"$(nproc)" ARCH=arm64 CROSS_COMPILE=aarch64-linux-gnu- dtbs 2>&1 | tee dtbs.log
+          export CCACHE_DIR=$HOME/.cache/ccache
+          make -j"$(nproc)" ARCH=arm64 CROSS_COMPILE=aarch64-linux-gnu- CC="ccache aarch64-linux-gnu-gcc" HOSTCC="ccache gcc" dtbs 2>&1 | tee dtbs.log
           ls -l arch/arm64/boot/dts/qcom/msm8937-oppo-a57.dtb
 
       - name: Build kernel + modules
         run: |
           set -o pipefail
-          make -j"$(nproc)" ARCH=arm64 CROSS_COMPILE=aarch64-linux-gnu- Image.gz modules 2>&1 | tee build.log
+          export CCACHE_DIR=$HOME/.cache/ccache
+          make -j"$(nproc)" ARCH=arm64 CROSS_COMPILE=aarch64-linux-gnu- CC="ccache aarch64-linux-gnu-gcc" HOSTCC="ccache gcc" Image.gz modules 2>&1 | tee build.log
 
       - name: Upload artifacts
         if: always()
@@ -45,3 +56,7 @@ jobs:
             .config
             dtbs.log
             build.log
+
+      - name: ccache stats
+        if: always()
+        run: ccache -s || true
