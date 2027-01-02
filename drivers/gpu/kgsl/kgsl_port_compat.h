@@ -96,6 +96,6 @@ static inline int clk_set_flags(struct clk *clk, unsigned long flags) { return 0
 
 /* vendor helper missing in mainline (fixed, was inserted 3x) */
 static inline int of_fdt_get_ddrtype(void) { return 0; }
-static inline int of_fdt_get_ddrhbb(void) { return 0; }
+static inline int of_fdt_get_ddrhbb(int a, int b) { return 0; }
 
 #endif
