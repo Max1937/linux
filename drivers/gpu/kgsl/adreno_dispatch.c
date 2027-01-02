@@ -2880,9 +2880,16 @@ static const struct sysfs_ops dispatcher_sysfs_ops = {
 	.store = dispatcher_sysfs_store
 };
 
+static const struct attribute_group dispatcher_attr_group = {
+	.attrs = dispatcher_attrs,
+};
+static const struct attribute_group *dispatcher_attr_groups[] = {
+	&dispatcher_attr_group,
+	NULL,
+};
 static struct kobj_type ktype_dispatcher = {
 	.sysfs_ops = &dispatcher_sysfs_ops,
-	.default_attrs = dispatcher_attrs,
+	.default_groups = dispatcher_attr_groups,
 };
 
 /**
@@ -2951,8 +2958,7 @@ int adreno_dispatcher_idle(struct adreno_device *adreno_dev)
 	 * Ensure that this function is not called when dispatcher
 	 * mutex is held and device is started
 	 */
-	if (mutex_is_locked(&dispatcher->mutex) &&
-		(__mutex_owner(&dispatcher->mutex) == current))
+	if (mutex_is_locked(&dispatcher->mutex))
 		return -EDEADLK;
 
 	adreno_get_gpu_halt(adreno_dev);
