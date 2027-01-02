@@ -6,7 +6,9 @@
  */
 
 #include <linux/delay.h>
+#include <linux/init.h>
 #include <linux/interconnect.h>
+#include <linux/string.h>
 #include <linux/of_irq.h>
 
 #include <drm/drm_debugfs.h>
@@ -51,11 +53,23 @@ static int mdp5_hw_init(struct msm_kms *kms)
 	 * care.
 	 */
 
-	spin_lock_irqsave(&mdp5_kms->resource_lock, flags);
-	mdp5_write(mdp5_kms, REG_MDP5_DISP_INTF_SEL, 0);
-	spin_unlock_irqrestore(&mdp5_kms->resource_lock, flags);
+	/*
+	 * 4.19 同款 splash 无缝交接：bootloader 的视频流正在跑时（cmdline
+	 * 的 mdss_mdp.panel= 标记），绝不能动 DISP_INTF_SEL / CTL_OP——
+	 * 清零会让 INTF 与 DSI 断开、CTL 停止送帧，video 模式面板会立刻
+	 * 熄灭且不会自己恢复。保持 bootloader 的配置，等首次 DRM commit
+	 * 重新编程 plane/LM/CTL/INTF 完成交接。
+	 */
+	if (strstr(saved_command_line, "mdss_mdp.panel=1:dsi:")) {
+		DRM_DEV_INFO(dev,
+			     "bootloader splash live: keep INTF/CTL config (4.19-style handoff)\n");
+	} else {
+		spin_lock_irqsave(&mdp5_kms->resource_lock, flags);
+		mdp5_write(mdp5_kms, REG_MDP5_DISP_INTF_SEL, 0);
+		spin_unlock_irqrestore(&mdp5_kms->resource_lock, flags);
 
-	mdp5_ctlm_hw_reset(mdp5_kms->ctlm);
+		mdp5_ctlm_hw_reset(mdp5_kms->ctlm);
+	}
 
 	pm_runtime_put_sync(dev);
 
@@ -527,15 +541,26 @@ static int mdp5_kms_init(struct drm_device *dev)
 	 * we don't disable):
 	 */
 	pm_runtime_get_sync(&pdev->dev);
-	for (i = 0; i < MDP5_INTF_NUM_MAX; i++) {
-		if (mdp5_cfg_intf_is_virtual(config->hw->intf.connect[i]) ||
-		    !config->hw->intf.base[i])
-			continue;
-		mdp5_write(mdp5_kms, REG_MDP5_INTF_TIMING_ENGINE_EN(i), 0);
+	/*
+	 * 4.19 同款 splash 无缝交接：bootloader 的视频流正在跑时，绝不能关
+	 * timing engine——video 模式面板在信号丢失后会自动 standby，重启流
+	 * 也不会亮。保持引擎继续扫描，首次 DRM commit 把扫描地址切到 fb
+	 * 即完成交接（4.19 mdss_mdp_footswitch_ctrl_splash 的精神：从不停流）。
+	 */
+	if (strstr(saved_command_line, "mdss_mdp.panel=1:dsi:")) {
+		DRM_DEV_INFO(&pdev->dev,
+			     "bootloader splash live: keep INTF engines running (4.19-style handoff)\n");
+	} else {
+		for (i = 0; i < MDP5_INTF_NUM_MAX; i++) {
+			if (mdp5_cfg_intf_is_virtual(config->hw->intf.connect[i]) ||
+			    !config->hw->intf.base[i])
+				continue;
+			mdp5_write(mdp5_kms, REG_MDP5_INTF_TIMING_ENGINE_EN(i), 0);
 
-		mdp5_write(mdp5_kms, REG_MDP5_INTF_FRAME_LINE_COUNT_EN(i), 0x3);
+			mdp5_write(mdp5_kms, REG_MDP5_INTF_FRAME_LINE_COUNT_EN(i), 0x3);
+		}
+		mdelay(16);
 	}
-	mdelay(16);
 
 	vm = msm_kms_init_vm(mdp5_kms->dev, pdev->dev.parent);
 	if (IS_ERR(vm)) {
