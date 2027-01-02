@@ -377,11 +377,17 @@
 
 &mdss {
 	status = "okay";
-	interconnects = <&snoc_mm MAS_MDP RPM_ALWAYS_TAG
-			 &bimc SLV_EBI RPM_ALWAYS_TAG>,
-			<&bimc MAS_APPS_PROC RPM_ACTIVE_TAG
-			 &pcnoc SLV_DISP_SS_CFG RPM_ACTIVE_TAG>;
-	interconnect-names = "mdp0-mem", "cpu-cfg";
+
+	/*
+	 * 这里原来照 4.19 的 mdss_bus_bandwidth_ctrl 写了 interconnects =
+	 * <&snoc_mm ...>，但 7.1.3 的 msm8916_defconfig 没开
+	 * CONFIG_INTERCONNECT_QCOM，provider 不会注册，of_icc_get() 返回
+	 * -EPROBE_DEFER，mdp5 的 msm_icc_get() 会把这个错误传下去，
+	 * icc_set_bw() 里 WARN_ON(IS_ERR(path)) → 显示 probe 被拖死。
+	 *
+	 * 首屏日志测试阶段先不挂 interconnect（总线投票只影响带宽，不影响
+	 * 能不能点亮）；以后要开 CONFIG_INTERCONNECT_QCOM_MSM8937 再加回来。
+	 */
 };
 
 &mdp {
