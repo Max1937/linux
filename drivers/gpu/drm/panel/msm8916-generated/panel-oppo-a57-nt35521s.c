@@ -69,9 +69,52 @@ module_param(cont_splash, bool, 0444);
 MODULE_PARM_DESC(cont_splash, "Adopt live bootloader panel state (mdss_mdp.panel cmdline)");
 
 
+/*
+ * 7.1.3 里 saved_command_line 没 EXPORT_SYMBOL，面板驱动是模块时链接不到；
+ * 模块情况改从 DT /chosen 的 bootargs 读（bootloader 传进来的就是它）。
+ */
+static const char *a57_boot_cmdline(void)
+{
+	struct device_node *chosen;
+	const char *prop;
+	int len;
+
+	chosen = of_find_node_by_path("/chosen");
+	if (!chosen)
+		return NULL;
+	prop = of_get_property(chosen, "bootargs", &len);
+	if (!prop || len <= 0) {
+		of_node_put(chosen);
+		return NULL;
+	}
+	/*
+	 * 返回值在 of_node_put() 之后可能失效，复制一份到静态缓冲。
+	 * 只在 probe 路径调用，串行执行，无需加锁。
+	 */
+	{
+		static char cmdline[1024];
+		size_t n = min_t(size_t, len, sizeof(cmdline) - 1);
+
+		memcpy(cmdline, prop, n);
+		cmdline[n] = '\0';
+		of_node_put(chosen);
+		return cmdline;
+	}
+}
+
 static bool a57_cmdline_panel_is(const char *needle)
 {
-	const char *p = strstr(saved_command_line, "mdss_mdp.panel=");
+	const char *p;
+
+#ifndef MODULE
+	p = strstr(saved_command_line, "mdss_mdp.panel=");
+#else
+	{
+		const char *cmd = a57_boot_cmdline();
+
+		p = cmd ? strstr(cmd, "mdss_mdp.panel=") : NULL;
+	}
+#endif
 	size_t n = strlen(needle);
 	const char *name, *end, *i;
 
