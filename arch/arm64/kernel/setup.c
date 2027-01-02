@@ -292,6 +292,14 @@ void __init __no_sanitize_address setup_arch(char **cmdline_p)
 	setup_machine_fdt(__fdt_pointer);
 
 	/*
+	 * OPPO A57 第一屏日志：bootloader 的 cmdline 里没有 console=tty0，
+	 * fbcon 就拿不到 printk（日志只走串口）。这里在解析 early param 之前
+	 * 追加 console=tty0，只在缺失时加，不动原有的 console=ttyMSM0 等。
+	 */
+	if (!strstr(boot_command_line, "console=tty0"))
+		strlcat(boot_command_line, " console=tty0", COMMAND_LINE_SIZE);
+
+	/*
 	 * Initialise the static keys early as they may be enabled by the
 	 * cpufeature code and early parameters.
 	 */
