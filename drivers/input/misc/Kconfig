@@ -1016,3 +1016,11 @@ config INPUT_STPMIC1_ONKEY
 	  module will be called stpmic1_onkey.
 
 endif
+config INPUT_FPC1020
+	tristate "FPC1020 fingerprint sensor platform support"
+	depends on OF && GPIOLIB
+	help
+	  Say Y here to enable the FPC1020 (Fingerprint Cards BTP) sensor
+	  platform glue driver used on OPPO MSM8937/MSM8940 devices such as
+	  the A57 (16061).
+
