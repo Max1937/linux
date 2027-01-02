@@ -1,6 +1,6 @@
 # SPDX-License-Identifier: GPL-2.0-only
 ccflags-y += -I$(src)
-
+ccflags-y += -I$(src) -I$(srctree)/$(src)/compat -include $(src)/kgsl_port_compat.h
 msm_kgsl_core-y = \
 	kgsl.o \
 	kgsl_trace.o \
