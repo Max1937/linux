@@ -65,6 +65,17 @@
 #define DMA_ATTR_STRONGLY_ORDERED 0
 #endif
 
+
+#ifndef kern_addr_valid
+#define kern_addr_valid(addr) virt_addr_valid(addr)
+#endif
+
+#include <linux/mm.h>
+struct address_space;
+static inline int reclaim_address_space(struct address_space *mapping, void *data) { return 0; }
+static inline int proc_reclaim_notifier_register(struct notifier_block *nb) { return 0; }
+static inline void proc_reclaim_notifier_unregister(struct notifier_block *nb) {}
+
 /* vendor helper missing in mainline (fixed, was inserted 3x) */
 static inline int of_fdt_get_ddrtype(void) { return 0; }
 
