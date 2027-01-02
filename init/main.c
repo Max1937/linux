@@ -147,6 +147,11 @@ char __initdata boot_command_line[COMMAND_LINE_SIZE];
 /* Untouched saved command line (eg. for /proc) */
 char *saved_command_line __ro_after_init;
 unsigned int saved_command_line_len __ro_after_init;
+/*
+ * 4.19 同款：mdp5/panel 驱动要读 mdss_mdp.panel= cmdline 做 splash 交接，
+ * 7.1.3 里 msm 是模块（DRM_MSM=m），不导出就 modpost 报 undefined。
+ */
+EXPORT_SYMBOL_GPL(saved_command_line);
 /* Command line for parameter parsing */
 static char *static_command_line;
 /* Untouched extra command line */
