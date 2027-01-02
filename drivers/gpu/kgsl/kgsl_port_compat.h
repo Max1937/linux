@@ -32,6 +32,22 @@
 #define del_timer_sync(timer) timer_delete_sync(timer)
 #endif
 
+
+#include <linux/vmalloc.h>
+#include <asm/cacheflush.h>
+
+#ifndef NR_UNRECLAIMABLE_PAGES
+#define NR_UNRECLAIMABLE_PAGES NR_UNEVICTABLE
+#endif
+
+#ifndef strlcpy
+#define strlcpy strscpy
+#endif
+
+#define dmac_flush_range(s, e) dcache_clean_inval_poc((unsigned long)(s), (unsigned long)(e))
+#define dmac_clean_range(s, e) dcache_clean_poc((unsigned long)(s), (unsigned long)(e))
+#define dmac_inv_range(s, e) dcache_inval_poc((unsigned long)(s), (unsigned long)(e))
+
 /* vendor helper missing in mainline (fixed, was inserted 3x) */
 static inline int of_fdt_get_ddrtype(void) { return 0; }
 
