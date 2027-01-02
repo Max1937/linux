@@ -1000,6 +1000,45 @@
 };
 
 /*
+ * ---- 影像/调制解调（4.19 的 oppo-msm8937/msm8937.dtsi + msm8937-mtp.dtsi）----
+ *
+ * 4.19 的 A57 板级把 venus（视频编解码）、modem（MPSS）、adsp 都打开了，
+ * 并给 modem 接了 mss/pll 两路供电。mainline msm8937.dtsi 里这些节点默认
+ * status = "disabled"，这里按 4.19 打开并把 firmware 内存区交给它们。
+ * mba/gps/memshare 是 modem 启动需要的配套内存区，4.19 的 msm8937-mtp.dtsi
+ * 也是全部启用。
+ */
+&venus {
+	status = "okay";
+};
+
+&venus_mem {
+	status = "okay";
+};
+
+&modem {
+	mss-supply = <&pm8937_s1>;
+	pll-supply = <&pm8937_l7>;
+	status = "okay";
+};
+
+&mpss_mem {
+	status = "okay";
+};
+
+&mba_mem {
+	status = "okay";
+};
+
+&gps_mem {
+	status = "okay";
+};
+
+&memshare {
+	status = "okay";
+};
+
+/*
  * ---- 音频（4.19 的 oppo-msm8937/msm8937-audio.dtsi）----
  *
  * 4.19 的 A57 走 PM8937 内置数字 codec + 模拟 codec，没有 TFA98xx / AK4376：
