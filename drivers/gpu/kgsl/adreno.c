@@ -1652,7 +1652,7 @@ static void _adreno_free_memories(struct adreno_device *adreno_dev)
 	kgsl_free_global(device, &pm4_fw->memdesc);
 }
 
-static int adreno_remove(struct platform_device *pdev)
+static void adreno_remove(struct platform_device *pdev)
 {
 	const struct of_device_id *of_id;
 	struct adreno_device *adreno_dev;
@@ -1661,7 +1661,7 @@ static int adreno_remove(struct platform_device *pdev)
 
 	of_id = of_match_device(adreno_match_table, &pdev->dev);
 	if (!of_id)
-		return -EINVAL;
+		return;
 
 	adreno_dev = (struct adreno_device *) of_id->data;
 	device = KGSL_DEVICE(adreno_dev);
