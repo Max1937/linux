@@ -198,7 +198,7 @@ ssize_t kgsl_proc_max_reclaim_limit_show(struct device *dev,
 static void kgsl_release_page_vec(struct pagevec *pvec)
 {
 	/* mainline: check_move_unevictable_folios() only; skip accounting */
-	__pagevec_release(pvec);
+	release_pages(pvec->pages, pvec->nr);
 }
 
 static int kgsl_reclaim_callback(struct notifier_block *nb,

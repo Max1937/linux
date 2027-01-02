@@ -17,8 +17,8 @@ config QCOM_ADRENO_DEFAULT_GOVERNOR
 	depends on QCOM_KGSL
 
 config QCOM_KGSL_IOMMU
-	bool
-	default y if QCOM_KGSL && (MSM_IOMMU || ARM_SMMU)
+	bool "KGSL IOMMU support"
+	default n
 
 config CORESIGHT_ADRENO
 	bool

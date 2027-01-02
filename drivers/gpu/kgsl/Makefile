@@ -3,6 +3,7 @@ ccflags-y += -I$(src)
 ccflags-y += -I$(src) -I$(srctree)/$(src)/compat -include $(src)/kgsl_port_compat.h
 msm_kgsl_core-y = \
 	kgsl.o \
+	kgsl_port_stubs.o \
 	kgsl_trace.o \
 	kgsl_drawobj.o \
 	kgsl_ioctl.o \
