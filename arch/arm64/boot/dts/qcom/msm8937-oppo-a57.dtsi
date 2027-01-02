@@ -37,12 +37,14 @@
 #include <dt-bindings/input/linux-event-codes.h>
 #include <dt-bindings/interrupt-controller/irq.h>
 #include <dt-bindings/leds/common.h>
+#include <dt-bindings/input/qcom,spmi-haptics.h>
 #include <dt-bindings/clock/qcom,gcc-msm8917.h>
 #include <dt-bindings/power/qcom-rpmpd.h>
 
 #include "msm8937.dtsi"
 #include "pm8937.dtsi"
 #include "pmi8950.dtsi"
+#include "msm8937-qdsp6.dtsi"
 
 /*
  * mainline 的 msm8937.dtsi 里 qseecom 区放在 0x85b00000（8MiB），
@@ -132,6 +134,46 @@
 			linux,code = <KEY_VOLUMEDOWN>;
 			debounce-interval = <15>;
 		};
+	};
+
+	/*
+	 * ---- 电池 ----
+	 * 4.19 的 oppo-msm8937/batterydata-oppo16061-{sdi,lg,atl,non-std}-2820mah.dtsi：
+	 *   max-voltage-uv = 4370000, nom-batt-capacity-mah = 2820
+	 * mainline 的 simple-battery 只认通用属性，取标称值：
+	 *   满充 2820mAh，满压 4.37V，截止 3.4V（4.19 的 fg-cutoff-voltage-mv = 3500）。
+	 */
+	battery: battery {
+		compatible = "simple-battery";
+
+		charge-full-design-microamp-hours = <2820000>;
+		charge-term-current-microamp = <100000>;
+		constant-charge-current-max-microamp = <1000000>;
+		voltage-min-design-microvolt = <3400000>;
+		voltage-max-design-microvolt = <4370000>;
+	};
+
+	/*
+	 * ---- 音频功放 ----
+	 * 4.19 的 oppo-msm8937/msm8937-audio.dtsi：
+	 *   oppo-spk-pa-en    = <&tlmm 86 0x00>;   扬声器 PA 使能
+	 *   oppo-spk-boost-en = <&tlmm 85 0x00>;   扬声器升压使能（gpio-hog 常开，见 &tlmm）
+	 *   oppo-hp-pa-en     = <&tlmm 46 0x00>;   耳机 PA 使能
+	 *   oppo-hp-vdd-supply = <&pm8937_l11>;
+	 * mainline 没有 oppo_audio_custom 驱动，用 simple-audio-amplifier
+	 * 把这两路 GPIO 挂到 ASoC 的 DAPM 上（land 的 aw8738/开关同款做法）。
+	 */
+	speaker_amp: audio-amplifier {
+		compatible = "simple-audio-amplifier";
+		enable-gpios = <&tlmm 86 GPIO_ACTIVE_HIGH>;
+		sound-name-prefix = "Speaker Amp";
+	};
+
+	headphones_amp: audio-switch {
+		compatible = "simple-audio-amplifier";
+		enable-gpios = <&tlmm 46 GPIO_ACTIVE_HIGH>;
+		VCC-supply = <&pm8937_l11>;
+		sound-name-prefix = "Headphones Amp";
 	};
 
 	vph_pwr: vph-pwr-regulator {
@@ -701,6 +743,18 @@
 		drive-strength = <2>;
 		bias-pull-up;
 	};
+
+	/*
+	 * 扬声器 PA 的升压使能（gpio85）。4.19 的 oppo_audio_custom 在开扬声器时
+	 * 才拉高；mainline 的 simple-audio-amplifier 只有一个 enable GPIO，
+	 * 所以这里用 gpio-hog 常开。
+	 */
+	spk-boost-hog {
+		gpio-hog;
+		gpios = <85 GPIO_ACTIVE_HIGH>;
+		output-high;
+		line-name = "spk_boost_en";
+	};
 };
 
 /* ---- PMIC ---- */
@@ -897,6 +951,116 @@
 
 &sleep_clk {
 	clock-frequency = <32768>;
+};
+
+/*
+ * ---- PMI8950 外设（4.19 的 oppo-msm8937/msm8937-pmi8950-mtp.dtsi）----
+ *
+ * 4.19 的 A57 板级在 pmi8950 上启用：
+ *   qpnp_fg / qpnp_smbcharger（battery-data 指向 4 份 oppo16061 电池曲线）
+ *   flash_led（pmi8950_flash0/torch0/switch）
+ *   pmi_haptic（ERM 马达，vmax 2000mV，wave-play-rate 5263us）
+ * mainline 对应的驱动都在（pmi8994_fg / qcom-smbchg / leds-qcom-flash-v1 /
+ * qcom-spmi-haptics），只是 pmi8950.dtsi 里默认 status = "disabled"，这里打开。
+ */
+&pmi8950_fg {
+	monitored-battery = <&battery>;
+	power-supplies = <&pmi8950_smbcharger>;
+	status = "okay";
+};
+
+&pmi8950_smbcharger {
+	monitored-battery = <&battery>;
+	status = "okay";
+};
+
+&pmi8950_flash {
+	#address-cells = <1>;
+	#size-cells = <0>;
+	status = "okay";
+
+	led@0 {
+		reg = <0>;
+		function = LED_FUNCTION_FLASH;
+		color = <LED_COLOR_ID_WHITE>;
+		led-max-microamp = <200000>;
+		flash-max-microamp = <1000000>;
+		flash-max-timeout-us = <1280000>;
+	};
+};
+
+&pmi8950_haptics {
+	qcom,actuator-type = <HAP_TYPE_ERM>;
+	qcom,wave-play-rate-us = <5263>;
+	qcom,wave-shape = <HAP_WAVE_SQUARE>;
+	qcom,vmax-millivolt = <2000>;
+	qcom,brake-pattern = <0x3 0x3 0x0 0x0>;
+
+	status = "okay";
+};
+
+/*
+ * ---- 音频（4.19 的 oppo-msm8937/msm8937-audio.dtsi）----
+ *
+ * 4.19 的 A57 走 PM8937 内置数字 codec + 模拟 codec，没有 TFA98xx / AK4376：
+ *   AMIC1 = 主麦, AMIC2 = 耳机麦, AMIC3 = 副麦
+ *   wcd_codec 的 MBHC 阈值、hphl 常开、micbias1 外置电容均照 4.19
+ *   三个供电轨：vdd-cdc-io=l5(1.8V), vdd-cdc-tx-rx-cx=s4(2.05V), vdd-micbias=l13
+ * 路由用 mainline msm8916-wcd codec 的 DAPM 名字（land 同款写法）。
+ */
+&apr {
+	status = "okay";
+};
+
+&lpass_codec {
+	status = "okay";
+};
+
+&adsp {
+	status = "okay";
+};
+
+&adsp_mem {
+	status = "okay";
+};
+
+&wcd_codec {
+	qcom,hphl-jack-type-normally-open;
+	qcom,mbhc-vthreshold-high = <75 225 450 510 540>;
+	qcom,mbhc-vthreshold-low = <25 200 325 500 530>;
+	qcom,micbias1-ext-cap;
+
+	vdd-cdc-io-supply = <&pm8937_l5>;
+	vdd-cdc-tx-rx-cx-supply = <&pm8937_s4>;
+	vdd-micbias-supply = <&pm8937_l13>;
+
+	status = "okay";
+};
+
+&sound {
+	model = "OPPO A57";
+
+	aux-devs = <&speaker_amp>, <&headphones_amp>;
+	widgets =
+		"Speaker", "Speaker",
+		"Headphone", "Headphones";
+	pin-switches = "Speaker", "Headphones";
+	audio-routing =
+		"Speaker", "Speaker Amp OUTL",
+		"Speaker Amp INL", "SPK_OUT",
+		"Headphones", "Headphones Amp OUTL",
+		"Headphones", "Headphones Amp OUTR",
+		"Headphones Amp INL", "HPH_L",
+		"Headphones Amp INR", "HPH_R",
+		"AMIC1", "MIC BIAS External1",
+		"AMIC2", "MIC BIAS External2",
+		"AMIC3", "MIC BIAS External1",
+		"MM_DL1", "MultiMedia1 Playback",
+		"MM_DL3", "MultiMedia3 Playback",
+		"MM_DL4", "MultiMedia4 Playback",
+		"MultiMedia2 Capture", "MM_UL2";
+
+	status = "okay";
 };
 
 /* 4.9 同款：关闭 vbmeta，禁用 vendor fstab。
