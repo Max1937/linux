@@ -32,8 +32,18 @@
  */
 &mdss_dsi0 {
 	panel@0 {
-		/* 两种屏都由同一驱动按 mdss_mdp.panel cmdline 自动选择 */
-		compatible = "oppo,a57-nt35521s-video", "oppo,a57-hx8394f-video";
+		/*
+		 * 7 种 A57 面板（4.19 oppo-msm8937/dsi-panel-oppo16061*）由同一驱动
+		 * 按 mdss_mdp.panel cmdline 自动选择变体，这里列出全部 compatible。
+		 */
+		compatible = "oppo,a57-nt35521s-video", "oppo,a57-hx8394f-video",
+			     "oppo,a57-boe-nt35521s-b8-video",
+			     "oppo,a57-truly-nt35521s-video",
+			     "oppo,a57-boe-nt35521s-video",
+			     "oppo,a57-tianma-hx8394f-video",
+			     "oppo,a57-truly-hx8394f-new-video",
+			     "oppo,a57-truly-hx8394f-video",
+			     "oppo,a57-boe-hx8394f-video";
 		reg = <0>;
 
 		reset-gpios = <&tlmm 60 GPIO_ACTIVE_HIGH>;
