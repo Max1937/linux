@@ -7,30 +7,17 @@
 
 #ifndef nth_page
 #define nth_page(page, n) ((page) + (n))
-
-/* vendor helpers missing in mainline */
-static inline int of_fdt_get_ddrtype(void) { return 0; }
-
 #endif
 
 #ifndef DEVFREQ_NAME_LEN
 #define DEVFREQ_NAME_LEN 16
-
-/* vendor helpers missing in mainline */
-static inline int of_fdt_get_ddrtype(void) { return 0; }
-
 #endif
 
 #ifndef MM_UNRECLAIMABLE
 #define MM_UNRECLAIMABLE MM_ANONPAGES
-
-/* vendor helpers missing in mainline */
-static inline int of_fdt_get_ddrtype(void) { return 0; }
-
 #endif
 
-
-/* vendor helpers missing in mainline */
+/* vendor helper missing in mainline (fixed, was inserted 3x) */
 static inline int of_fdt_get_ddrtype(void) { return 0; }
 
 #endif
