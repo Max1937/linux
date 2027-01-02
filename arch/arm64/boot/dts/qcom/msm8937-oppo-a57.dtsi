@@ -460,6 +460,38 @@
 &blsp1_i2c3 {
 	status = "okay";
 
+	/*
+	 * 呼吸灯 KTD2026 @ i2c_3 0x30（4.19 的 oppo-msm8937/msm8937-mtp.dtsi：
+	 *   ktd2026@30 { compatible = "ktd,ktd2026"; reg = <0x30>;
+	 *                ktd2026,max_brightness = <0x18>; }）
+	 *
+	 * 4.19/4.9 用 vendor 的 drivers/misc/ktd_shineled/ktd2026_driver.c，
+	 * 只注册一个 ".name = white" 的 led_classdev，并把 LED 接在通道 2
+	 * （KTD2026 的 D2，宏 LED2_OUT_PWM1）。mainline 有匹配的
+	 * kinetic,ktd2026 驱动（leds-ktd202x.c），但要求：
+	 *   · vin/vio 两路 regulator（时间上只需要 enable，驱动不改电压）
+	 *   · 至少一个 led@<reg> 子节点，reg 就是通道号（0..2）
+	 * 所以这里按通道 2 写 led@2（白色 = "white"，和 vendor 的类名一致）。
+	 * vin 取 VPH_PWR（3.7V 常开，KTD2026 的 LED 供电），vio 取
+	 * pm8937_l6（1.8V I/O；该轨在 regulators-0 里本身就是 always-on）。
+	 */
+	ktd2026@30 {
+		compatible = "kinetic,ktd2026";
+		reg = <0x30>;
+		#address-cells = <1>;
+		#size-cells = <0>;
+
+		vin-supply = <&vph_pwr>;
+		vio-supply = <&pm8937_l6>;
+
+		led@2 {
+			reg = <2>;
+			function = LED_FUNCTION_STATUS;
+			color = <LED_COLOR_ID_WHITE>;
+			label = "white";
+		};
+	};
+
 	touchscreen@5d {
 		compatible = "goodix,gt5688";
 		reg = <0x5d>;
