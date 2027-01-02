@@ -87,8 +87,17 @@
 		 *
 		 * 720x1280x3 = 2764800 字节（0x2A3000），比 R9s 的 1080p 小。
 		 */
+		/*
+		 * DRM_MSM 已经能起来（mdp5+DSI+panel 都 probe 成功），这个
+		 * 诊断用的 simpledrm framebuffer 必须关掉：它先于 msm DRM
+		 * 注册成 fb0，fbcon 会绑到它上面，而 simpledrm 的 framebuffer
+		 * 没有内核虚拟地址（sys_imageblit 报 "framebuffer is not in
+		 * virtual address space"），屏幕上什么都没有，只剩背光。
+		 * 关掉后 fbcon 就只能绑 msm 的 msmdrmfb。
+		 */
 		framebuffer@90001000 {
 			compatible = "simple-framebuffer";
+			status = "disabled";
 			reg = <0x0 0x90001000 0x0 (720 * 1280 * 3)>;
 
 			width = <720>;
