@@ -48,6 +48,23 @@
 #define dmac_clean_range(s, e) dcache_clean_poc((unsigned long)(s), (unsigned long)(e))
 #define dmac_inv_range(s, e) dcache_inval_poc((unsigned long)(s), (unsigned long)(e))
 
+
+#include <linux/of_platform.h>
+#include <linux/timekeeping.h>
+
+#ifndef get_seconds
+#define get_seconds() ((unsigned long)ktime_get_real_seconds())
+#endif
+#ifndef getboottime
+#define getboottime(t) getboottime64(t)
+#endif
+#ifndef strtobool
+#define strtobool kstrtobool
+#endif
+#ifndef DMA_ATTR_STRONGLY_ORDERED
+#define DMA_ATTR_STRONGLY_ORDERED 0
+#endif
+
 /* vendor helper missing in mainline (fixed, was inserted 3x) */
 static inline int of_fdt_get_ddrtype(void) { return 0; }
 
