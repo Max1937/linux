@@ -1069,16 +1069,15 @@ static int a57_nt35521s_probe(struct mipi_dsi_device *dsi)
 
 static void a57_nt35521s_remove(struct mipi_dsi_device *dsi)
 {
+	struct oppo_panel *ctx = mipi_dsi_get_drvdata(dsi);
 	int ret;
 
 	ret = mipi_dsi_detach(dsi);
 	if (ret < 0)
 		dev_err(&dsi->dev, "failed to detach from DSI host: %d\n", ret);
 
+	/* 7.1.3 没有 devm_drm_panel_add()，链表的摘除要自己来 */
 	drm_panel_remove(&ctx->panel);
-
-	/* 面板本体由 devm_drm_panel_add() 注册的 devres 动作负责 unlink，
-	 * 这里不能再 drm_panel_remove()（会多 release 一次引用）。 */
 }
 
 static const struct of_device_id a57_nt35521s_of_match[] = {
